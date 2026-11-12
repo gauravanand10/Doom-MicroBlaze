@@ -1,0 +1,10 @@
+Starting: doom -iwad doom1.wad -mb 32 -nogui -gameversion 1.8 -timedemo demo1
+FPS 509.0 (2545 frames in 5000 ms)
+timed 5026 gametics in 317 realtics (554.921143 fps)
+SUMMARY exit=-1 frames=5065 time_ms=9088 avg_fps=557.3
+VIDEO frames=5065 present_avg_us=64 swap_wait_avg_us=0 palette_uploads=151
+instructions per frame: 1.79 M (incl. 64 KB copy + cache flush per frame)
+estimated at 100 MHz, CPI 1.2: 46.4 FPS (DOOM caps gameplay at 35)
+estimated at 100 MHz, CPI 1.5: 37.2 FPS (DOOM caps gameplay at 35)
+estimated at 100 MHz, CPI 2.0: 27.9 FPS (DOOM caps gameplay at 35)
+estimated at 100 MHz, CPI 2.5: 22.3 FPS (DOOM caps gameplay at 35)
