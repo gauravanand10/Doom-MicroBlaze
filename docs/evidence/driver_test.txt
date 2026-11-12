@@ -1,0 +1,8 @@
+Video: 320x200 8-bit indexed, 3x to 1280x720p60 HDMI, banks 0x80100000/0x80140000, status 0x0
+video: 2 frames double-buffered, palette committed with the frame, bars until first frame
+ADV7511: rev 0x14, HPD high (monitor present), 38 registers written
+ADV7511: monitor connected, re-initialising
+ADV7511: rev 0x14, HPD high (monitor present), 38 registers written
+adv7511: 39 I2C writes identical to the RTL bench vectors; re-initialises on hot-plug
+input: buttons, ANSI arrows and auto-release OK
+PASS kc705_driver_test
