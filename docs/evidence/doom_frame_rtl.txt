@@ -1,0 +1,2 @@
+hw/tb/tb_doom_frame.sv:102: $finish called at 49887485566 (1ps)
+captured words: 921600  expected: 921600  mismatches: 0
