@@ -1,0 +1,18 @@
+doom_kc705.elf  :
+section                    size         addr
+.vectors.reset                8            0
+.vectors.sw_exception         8            8
+.vectors.interrupt            8           16
+.vectors.hw_exception         8           32
+.lmb_text                  4752           80
+.lmb_data                   200         4832
+.sdata2                       0         5032
+.sdata                        0         5032
+.sbss                         0         5032
+.lmb_bss                  72688         5056
+.stack                    24576        77744
+.text                    392900   2149580800
+.rodata                 4308212   2149973728
+.data                     61072   2154281940
+.bss                     238204   2154343012
+Total                   5102636
