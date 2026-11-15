@@ -1,0 +1,366 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Mon Oct 26 16:20:12 2026
+# Process ID: 13660
+# Current directory: D:/KC705_DOOM/final_github_doom
+# Command line: vivado.exe -mode batch -source hw\tcl\export_vivado_artifacts.tcl -log results\logs\export_vivado.log -journal results\logs\export_vivado.jou -tclargs D:\KC705_DOOM\kc705_doom_mb\hw\vivado_proj\kc705_doom\kc705_doom.xpr archive
+# Log file: D:/KC705_DOOM/final_github_doom/results/logs/export_vivado.log
+# Journal file: D:/KC705_DOOM/final_github_doom\results\logs\export_vivado.jou
+# Running On        :Gaurav
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :13th Gen Intel(R) Core(TM) i5-13420H
+# CPU Frequency     :2611 MHz
+# CPU Physical cores:8
+# CPU Logical cores :12
+# Host memory       :16802 MB
+# Swap memory       :14361 MB
+# Total Virtual     :31164 MB
+# Available Virtual :3083 MB
+#-----------------------------------------------------------
+source {hw\tcl\export_vivado_artifacts.tcl}
+# set script_dir [file dirname [file normalize [info script]]]
+# set root [file normalize [file join $script_dir .. ..]]
+# set xpr [file normalize [file join $root hw vivado_proj kc705_doom kc705_doom.xpr]]
+# if {$argc > 0 && [lindex $argv 0] ne ""} { set xpr [file normalize [lindex $argv 0]] }
+# set do_archive [expr {[lsearch $argv archive] >= 0}]
+# if {![file exists $xpr]} { error "Project not found: $xpr (run scripts\\build_hw.bat first)" }
+# set out [file join $root vivado]
+# foreach d {block_design checkpoints reports} { file mkdir [file join $out $d] }
+# set proj_dir [file dirname $xpr]
+# open_project $xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/KC705_DOOM/kc705_doom_mb/hw/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+open_project: Time (s): cpu = 00:00:15 ; elapsed = 00:00:44 . Memory (MB): peak = 631.691 ; gain = 317.711
+# puts "Opened $xpr"
+Opened D:/KC705_DOOM/kc705_doom_mb/hw/vivado_proj/kc705_doom/kc705_doom.xpr
+# set bd_file [lindex [get_files -quiet kc705_system.bd] 0]
+# if {$bd_file eq ""} { error "kc705_system.bd not found in the project" }
+# file copy -force $bd_file [file join $out block_design kc705_system.bd]
+# open_bd_design D:/KC705_DOOM/kc705_doom_mb/hw/vivado_proj/kc705_doom/kc705_doom.srcs/sources_1/bd/kc705_system/kc705_system.bd
+Reading block design file <D:/KC705_DOOM/kc705_doom_mb/hw/vivado_proj/kc705_doom/kc705_doom.srcs/sources_1/bd/kc705_system/kc705_system.bd>...
+Adding component instance block -- xilinx.com:ip:mig_7series:4.2 - mig_7series_0
+Adding component instance block -- xilinx.com:ip:microblaze:11.0 - microblaze_0
+Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - dlmb_v10
+Adding component instance block -- xilinx.com:ip:lmb_v10:3.0 - ilmb_v10
+Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - dlmb_bram_if_cntlr
+Adding component instance block -- xilinx.com:ip:lmb_bram_if_cntlr:4.0 - ilmb_bram_if_cntlr
+Adding component instance block -- xilinx.com:ip:blk_mem_gen:8.4 - lmb_bram
+Adding component instance block -- xilinx.com:ip:axi_interconnect:2.1 - microblaze_0_axi_periph
+Adding component instance block -- xilinx.com:ip:axi_crossbar:2.1 - xbar
+Adding component instance block -- xilinx.com:ip:axi_intc:4.1 - microblaze_0_axi_intc
+Adding component instance block -- xilinx.com:ip:xlconcat:2.1 - microblaze_0_xlconcat
+Adding component instance block -- xilinx.com:ip:mdm:3.2 - mdm_1
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_mig_7series_0_100M
+Adding component instance block -- xilinx.com:ip:smartconnect:1.0 - axi_smc
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_mig_7series_0_200M
+Adding component instance block -- xilinx.com:ip:axi_timer:2.0 - axi_timer_0
+Adding component instance block -- xilinx.com:ip:axi_uartlite:2.0 - axi_uartlite_0
+Adding component instance block -- xilinx.com:ip:axi_iic:2.1 - axi_iic_0
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_buttons
+Adding component instance block -- xilinx.com:ip:axi_gpio:2.0 - axi_gpio_led
+Adding component instance block -- openai.org:user:axi_blit_accel:1.0 - axi_blit_accel_0
+Adding component instance block -- xilinx.com:ip:util_vector_logic:2.0 - reset_button_invert
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - inactive_reset_tie
+Adding component instance block -- xilinx.com:ip:xlconstant:1.1 - iic_mux_reset_release
+Adding component instance block -- xilinx.com:ip:clk_wiz:6.0 - clk_wiz_hdmi
+Adding component instance block -- xilinx.com:ip:util_vector_logic:2.0 - mig_mmcm_unlocked
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_video
+Adding component instance block -- xilinx.com:ip:proc_sys_reset:5.0 - rst_video_mem
+Adding component instance block -- xilinx.com:module_ref:kc705_video_system:1.0 - video_out_0
+Adding component instance block -- xilinx.com:module_ref:axi_video_ctrl:1.0 - axi_video_ctrl_0
+Adding component instance block -- xilinx.com:ip:xlconcat:2.1 - irq_concat
+Adding component instance block -- xilinx.com:module_ref:irq_or4:1.0 - irq_any
+Successfully read diagram <kc705_system> from block design file <D:/KC705_DOOM/kc705_doom_mb/hw/vivado_proj/kc705_doom/kc705_doom.srcs/sources_1/bd/kc705_system/kc705_system.bd>
+open_bd_design: Time (s): cpu = 00:00:04 ; elapsed = 00:00:23 . Memory (MB): peak = 695.719 ; gain = 36.512
+# write_bd_tcl -force [file join $out block_design kc705_system_recreate.tcl]
+WARNING: [BD 41-2937] The design that will be created by this Tcl script contains the following user IPs:
+/axi_blit_accel_0
+Please add the following user repository(s):
+d:/KC705_DOOM/kc705_doom_mb/hw/ip_repo
+before sourcing this Tcl script or use write_project_tcl.
+WARNING: [BD 41-2925] The design that will be created by this Tcl script contains the following module references: kc705_video_system, axi_video_ctrl, irq_or4.
+Please add the sources of those modules before sourcing this Tcl script or use write_project_tcl.
+INFO: [BD 5-148] Tcl file written out <D:/KC705_DOOM/final_github_doom/vivado/block_design/kc705_system_recreate.tcl>.
+
+# foreach fmt {svg pdf} {
+#     if {[catch {write_bd_layout -force -format $fmt -orientation landscape \
+#             -file [file join $out block_design kc705_system.$fmt]} msg]} {
+#         puts "WARNING: write_bd_layout $fmt failed: $msg"
+#     }
+# }
+WARNING: [BD 5-349] write_bd_layout failed. Please run the tool in GUI mode and try again.
+WARNING: [BD 5-349] write_bd_layout failed. Please run the tool in GUI mode and try again.
+# set wrapper [lindex [get_files -quiet kc705_system_wrapper.v] 0]
+# if {$wrapper ne ""} { file copy -force $wrapper [file join $out block_design kc705_system_wrapper.v] }
+# close_bd_design [current_bd_design]
+# set dcp [file join $proj_dir kc705_doom.runs impl_1 kc705_top_routed.dcp]
+# if {[file exists $dcp]} {
+#     set mb [expr {[file size $dcp] / 1048576.0}]
+#     if {$mb < 95.0} {
+#         file copy -force $dcp [file join $out checkpoints kc705_top_routed.dcp]
+#         puts [format "Copied routed checkpoint (%.1f MB)" $mb]
+#     } else {
+#         puts [format "Routed checkpoint is %.1f MB: too large for GitHub, not copied" $mb]
+#     }
+# } else {
+#     puts "WARNING: no routed checkpoint at $dcp"
+# }
+Copied routed checkpoint (24.2 MB)
+# open_run impl_1
+INFO: [Device 21-403] Loading part xc7k325tffg900-2
+INFO: [Device 21-9227] Part: xc7k325tffg900-2 does not have CEAM library.
+Netlist sorting complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1336.758 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 3266 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 4 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2024.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+WARNING: [Constraints 18-550] Could not create 'IBUF_LOW_PWR' constraint because net 'system_i/kc705_system_i/clk_wiz_hdmi/clk_in1' is not directly connected to top level port. 'IBUF_LOW_PWR' is ignored for synthesis but preserved for implementation.
+Read ShapeDB Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.574 . Memory (MB): peak = 1619.203 ; gain = 0.000
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+INFO: [Designutils 20-5722] Start Reading Physical Databases.
+Reading placement.
+Read Netlist Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.137 . Memory (MB): peak = 2391.492 ; gain = 0.000
+Reading placer database...
+Read Device Cache: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 2391.492 ; gain = 0.000
+Read PlaceDB: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2398.684 ; gain = 7.191
+Read PulsedLatchDB: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2398.684 ; gain = 0.000
+Reading routing.
+Read RouteStorage: Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 2436.660 ; gain = 37.977
+Read Physdb Files: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2436.660 ; gain = 45.168
+Restored from archive | CPU: 9.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2436.660 ; gain = 45.168
+Generating merged BMM file for the design top 'kc705_top'...
+INFO: [Memdata 28-144] Successfully populated the BRAM INIT strings from the following elf files: d:/KC705_DOOM/kc705_doom_mb/hw/vivado_proj/kc705_doom/kc705_doom.gen/sources_1/bd/kc705_system/ip/kc705_system_microblaze_0_0/data/mb_bootloop_le.elf 
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.053 . Memory (MB): peak = 2443.102 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1556 instances were transformed.
+  IOBUF => IOBUF (IBUF, OBUFT): 2 instances
+  IOBUFDS_DIFF_OUT_DCIEN => IOBUFDS_DIFF_OUT_DCIEN (IBUFDS_IBUFDISABLE_INT(x2), INV, OBUFTDS_DCIEN(x2)): 8 instances
+  IOBUF_DCIEN => IOBUF_DCIEN (IBUF_IBUFDISABLE, OBUFT_DCIEN): 64 instances
+  LUT6_2 => LUT6_2 (LUT5, LUT6): 79 instances
+  OBUFDS => OBUFDS_DUAL_BUF (INV, OBUFDS(x2)): 1 instance 
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 34 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 1239 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 18 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 108 instances
+  SRLC16E => SRL16E: 2 instances
+  SRLC32E => SRL16E: 1 instance 
+
+open_run: Time (s): cpu = 00:01:11 ; elapsed = 00:02:00 . Memory (MB): peak = 2443.102 ; gain = 1746.285
+# set r [file join $out reports]
+# report_utilization -file [file join $r utilization_summary.rpt]
+# report_clock_utilization -file [file join $r clock_utilization.rpt]
+WARNING: [Device 21-9320] Failed to find the Oracle tile group with name 'HSR_BOUNDARY_TOP'. This is required for Clock regions and Virtual grid.
+WARNING: [Device 21-2174] Failed to initialize Virtual grid.
+report_clock_utilization: Time (s): cpu = 00:00:13 ; elapsed = 00:00:11 . Memory (MB): peak = 2907.609 ; gain = 464.508
+# report_clocks -file [file join $r clocks.rpt]
+# report_io -file [file join $r io.rpt]
+report_io: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.195 . Memory (MB): peak = 2927.953 ; gain = 20.344
+# report_timing -max_paths 20 -sort_by group -file [file join $r timing_worst_paths.rpt]
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -2, Delay Type: max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-78] ReportTimingParams: -max_paths 20 -nworst 1 -delay_type max -sort_by group.
+report_timing: Time (s): cpu = 00:00:18 ; elapsed = 00:00:11 . Memory (MB): peak = 3039.164 ; gain = 111.211
+# catch {report_methodology -file [file join $r methodology.rpt]}
+Command: report_methodology -file D:/KC705_DOOM/final_github_doom/vivado/reports/methodology.rpt
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+INFO: [Vivado_Tcl 2-1520] The results of Report Methodology are in file D:/KC705_DOOM/final_github_doom/vivado/reports/methodology.rpt.
+report_methodology completed successfully
+report_methodology: Time (s): cpu = 00:00:28 ; elapsed = 00:00:19 . Memory (MB): peak = 3144.500 ; gain = 105.336
+# report_route_status -file [file join $r route_status.rpt]
+# close_design
+# if {$do_archive} {
+#     set zip [file join $root results kc705_doom_project.xpr.zip]
+#     file mkdir [file dirname $zip]
+#     archive_project -force -include_config_settings $zip
+#     puts "Archived project: $zip ([expr {[file size $zip] / 1048576}] MB)"
+# }
+INFO: [Coretcl 2-137] starting archive...
+INFO: [Coretcl 2-1499] Saving project copy to temporary location 'D:/KC705_DOOM/final_github_doom/.Xil/Vivado-13660-Gaurav' for archiving project
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/KC705_DOOM/kc705_doom_mb/hw/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.1/data/ip'.
+INFO: [Coretcl 2-1211] Creating project copy for archival...
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is D:/KC705_DOOM/final_github_doom/.Xil/Vivado-13660-Gaurav/PrjAr/_X_/kc705_doom.cache/ip 
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aclk' of definition 'xilinx.com:signal:clock:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aclk' of definition 'xilinx.com:signal:clock:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aresetn' of definition 'xilinx.com:signal:reset:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'aresetn' of definition 'xilinx.com:signal:reset:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'S_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'S_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-4728] Bus Interface 'aclk': Added interface parameter 'ASSOCIATED_BUSIF' with value 'S_AXI'.
+INFO: [IP_Flow 19-4728] Bus Interface 'aclk': Added interface parameter 'ASSOCIATED_RESET' with value 'aresetn'.
+INFO: [IP_Flow 19-4728] Bus Interface 'aclk': Added interface parameter 'FREQ_HZ' with value '100000000'.
+INFO: [IP_Flow 19-4728] Bus Interface 'aresetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'S_AXI': Added interface parameter 'PROTOCOL' with value 'AXI4LITE'.
+INFO: [IP_Flow 19-4728] Bus Interface 'S_AXI': Added interface parameter 'READ_WRITE_MODE' with value 'READ_WRITE'.
+INFO: [IP_Flow 19-4728] Bus Interface 'S_AXI': Added interface parameter 'ADDR_WIDTH' with value '8'.
+INFO: [IP_Flow 19-4728] Bus Interface 'S_AXI': Added interface parameter 'DATA_WIDTH' with value '32'.
+INFO: [IP_Flow 19-7067] Note that bus interface 'aclk' has a fixed FREQ_HZ of '100000000'. This value will be respected whenever this IP is instantiated in IP Integrator.
+WARNING: [IP_Flow 19-587] [HDL Parser] HDL port or parameter 'line0' has a dependency on the module local parameter or undefined parameter 'LINE_WORDS'.
+WARNING: [IP_Flow 19-587] [HDL Parser] HDL port or parameter 'line1' has a dependency on the module local parameter or undefined parameter 'LINE_WORDS'.
+WARNING: [IP_Flow 19-587] [HDL Parser] HDL port or parameter 'fill_index' has a dependency on the module local parameter or undefined parameter 'WORD_IDX_W'.
+WARNING: [IP_Flow 19-587] [HDL Parser] HDL port or parameter 'src_word' has a dependency on the module local parameter or undefined parameter 'WORD_IDX_W'.
+INFO: [IP_Flow 19-5107] Inferred bus interface 'mem_clk' of definition 'xilinx.com:signal:clock:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'mem_clk' of definition 'xilinx.com:signal:clock:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'mem_reset' of definition 'xilinx.com:signal:reset:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'mem_reset' of definition 'xilinx.com:signal:reset:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clk' of definition 'xilinx.com:signal:clock:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_clk' of definition 'xilinx.com:signal:clock:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_reset' of definition 'xilinx.com:signal:reset:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'pix_reset' of definition 'xilinx.com:signal:reset:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'M_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'M_AXI' of definition 'xilinx.com:interface:aximm:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_R_CLK' of definition 'xilinx.com:signal:clock:1.0' (from X_INTERFACE_INFO parameter from HDL file).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'HDMI_R_CLK' of definition 'xilinx.com:signal:clock:1.0' (from 'X_INTERFACE_INFO' attribute).
+INFO: [IP_Flow 19-4728] Bus Interface 'mem_clk': Added interface parameter 'ASSOCIATED_RESET' with value 'mem_reset'.
+INFO: [IP_Flow 19-4728] Bus Interface 'pix_clk': Added interface parameter 'ASSOCIATED_RESET' with value 'pix_reset'.
+INFO: [IP_Flow 19-4728] Bus Interface 'mem_clk': Added interface parameter 'ASSOCIATED_BUSIF' with value 'M_AXI'.
+INFO: [IP_Flow 19-4728] Bus Interface 'mem_clk': Added interface parameter 'FREQ_HZ' with value '100000000'.
+INFO: [IP_Flow 19-4728] Bus Interface 'mem_reset': Added interface parameter 'POLARITY' with value 'ACTIVE_HIGH'.
+INFO: [IP_Flow 19-4728] Bus Interface 'pix_clk': Added interface parameter 'FREQ_HZ' with value '74250000'.
+INFO: [IP_Flow 19-4728] Bus Interface 'pix_reset': Added interface parameter 'POLARITY' with value 'ACTIVE_HIGH'.
+INFO: [IP_Flow 19-4728] Bus Interface 'M_AXI': Added interface parameter 'PROTOCOL' with value 'AXI4'.
+INFO: [IP_Flow 19-4728] Bus Interface 'M_AXI': Added interface parameter 'READ_WRITE_MODE' with value 'READ_ONLY'.
+INFO: [IP_Flow 19-4728] Bus Interface 'M_AXI': Added interface parameter 'ADDR_WIDTH' with value '32'.
+INFO: [IP_Flow 19-4728] Bus Interface 'M_AXI': Added interface parameter 'DATA_WIDTH' with value '32'.
+INFO: [IP_Flow 19-4728] Bus Interface 'M_AXI': Added interface parameter 'ID_WIDTH' with value '4'.
+INFO: [IP_Flow 19-4728] Bus Interface 'M_AXI': Added interface parameter 'FREQ_HZ' with value '100000000'.
+INFO: [IP_Flow 19-4728] Bus Interface 'HDMI_R_CLK': Added interface parameter 'FREQ_HZ' with value '74250000'.
+INFO: [IP_Flow 19-7067] Note that bus interface 'mem_clk' has a fixed FREQ_HZ of '100000000'. This value will be respected whenever this IP is instantiated in IP Integrator.
+INFO: [IP_Flow 19-7067] Note that bus interface 'pix_clk' has a fixed FREQ_HZ of '74250000'. This value will be respected whenever this IP is instantiated in IP Integrator.
+WARNING: [IP_Flow 19-5661] Bus Interface 'pix_clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-7067] Note that bus interface 'M_AXI' has a fixed FREQ_HZ of '100000000'. This value will be respected whenever this IP is instantiated in IP Integrator.
+INFO: [IP_Flow 19-7067] Note that bus interface 'HDMI_R_CLK' has a fixed FREQ_HZ of '74250000'. This value will be respected whenever this IP is instantiated in IP Integrator.
+INFO: [Coretcl 2-1213] Including run results for 'synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_microblaze_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_ilmb_bram_if_cntlr_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_rst_mig_7series_0_100M_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_timer_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_gpio_buttons_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_reset_button_invert_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_mdm_1_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_xbar_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_video_out_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_dlmb_bram_if_cntlr_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_dlmb_v10_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_uartlite_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_gpio_led_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_microblaze_0_axi_intc_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_mig_7series_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_ilmb_v10_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_lmb_bram_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_smc_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_rst_mig_7series_0_200M_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_iic_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_blit_accel_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_clk_wiz_hdmi_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_rst_video_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_axi_video_ctrl_0_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'kc705_system_irq_any_0_synth_1'
+INFO: [Coretcl 2-1213] Including run results for 'impl_1'
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_microblaze_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_ilmb_bram_if_cntlr_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_rst_mig_7series_0_100M_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_timer_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_gpio_buttons_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_reset_button_invert_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_mdm_1_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_xbar_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_video_out_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_dlmb_bram_if_cntlr_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_dlmb_v10_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_uartlite_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_gpio_led_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_microblaze_0_axi_intc_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_mig_7series_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_ilmb_v10_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_lmb_bram_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_smc_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_rst_mig_7series_0_200M_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_iic_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_blit_accel_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_clk_wiz_hdmi_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_rst_video_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_axi_video_ctrl_0_0_impl_1'...
+INFO: [Coretcl 2-133] re-setting run 'kc705_system_irq_any_0_impl_1'...
+INFO: [Coretcl 2-1212] Importing remotely added design sources and verilog include files (if any)...
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_blit_accel_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_blit_accel_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_gpio_buttons_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_gpio_buttons_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_gpio_led_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_gpio_led_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_iic_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_iic_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_smc_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_smc_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_timer_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_timer_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_uartlite_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_uartlite_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_axi_video_ctrl_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_axi_video_ctrl_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_clk_wiz_hdmi_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_clk_wiz_hdmi_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_dlmb_bram_if_cntlr_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_dlmb_bram_if_cntlr_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_dlmb_v10_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_dlmb_v10_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_ilmb_bram_if_cntlr_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_ilmb_bram_if_cntlr_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_ilmb_v10_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_ilmb_v10_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_irq_any_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_irq_any_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_lmb_bram_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_lmb_bram_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_mdm_1_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_mdm_1_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_microblaze_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_microblaze_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_microblaze_0_axi_intc_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_microblaze_0_axi_intc_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_mig_7series_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_mig_7series_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_reset_button_invert_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_reset_button_invert_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_rst_mig_7series_0_100M_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_rst_mig_7series_0_100M_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_rst_mig_7series_0_200M_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_rst_mig_7series_0_200M_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_rst_video_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_rst_video_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_video_out_0_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_video_out_0_0'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'kc705_system_xbar_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'kc705_system_xbar_0'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'constrs_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'sources_1'
+INFO: [filemgmt 20-334] All file(s) are already imported in fileset: 'utils_1'
+INFO: [filemgmt 20-348] Importing the appropriate files for fileset: 'utils_1'
+INFO: [Coretcl 2-1209] Adding archive summary file to the project...
+INFO: [Coretcl 2-1214] Preparing project files for archive...
+INFO: [Coretcl 2-1210] Compressing project files and data...
+INFO: [Coretcl 2-1215] Project archived (D:/KC705_DOOM/final_github_doom/results/kc705_doom_project.xpr.zip)
+INFO: [Coretcl 2-1216] To view the archive summary log in GUI, double click on 'Design Sources->Text->archive_project_summary.txt', or open this file from the archived project directory.
+archive_project: Time (s): cpu = 00:00:31 ; elapsed = 00:01:33 . Memory (MB): peak = 3144.500 ; gain = 0.000
+Archived project: D:/KC705_DOOM/final_github_doom/results/kc705_doom_project.xpr.zip (184 MB)
+# close_project
+# puts "Vivado artefacts exported to $out"
+Vivado artefacts exported to D:/KC705_DOOM/final_github_doom/vivado
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 26 16:26:05 2026...
