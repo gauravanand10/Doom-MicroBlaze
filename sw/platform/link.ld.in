@@ -1,0 +1,120 @@
+/*
+ * Linker script template, preprocessed with the board header values by the
+ * Makefile. Layout (KC705; QEMU uses the same offsets from its DDR base):
+ *   LMB BRAM 0x0000_0000  vectors, hot render code, small data, DOOM draw
+ *                         buffer (I_VideoBuffer) and the stack: 1-cycle access
+ *   DDR  +0x0010_0000     two 8-bit scanout banks (fixed in the video RTL)
+ *   DDR  +0x0020_0000     code, read-only data (embedded WAD), data, BSS
+ *   DDR  +0x0100_0000     heap (DOOM zone memory), up to HEAP_END
+ */
+#include "board.h"
+
+ENTRY(_start)
+
+MEMORY
+{
+    LMB (rwx) : ORIGIN = LMB_BASE + 0x50, LENGTH = LMB_SIZE - 0x50
+    DDR (rwx) : ORIGIN = DDR_BASE + 0x00200000, LENGTH = 0x00E00000
+}
+
+_STACK_SIZE = 0x6000;
+_heap_start = DDR_BASE + 0x01000000;
+_heap_end   = DDR_BASE + 0x09000000;
+
+SECTIONS
+{
+    .vectors.reset        LMB_BASE + 0x00 : { KEEP(*(.vectors.reset)) }
+    .vectors.sw_exception LMB_BASE + 0x08 : { KEEP(*(.vectors.sw_exception)) }
+    .vectors.interrupt    LMB_BASE + 0x10 : { KEEP(*(.vectors.interrupt)) }
+    .vectors.hw_exception LMB_BASE + 0x20 : { KEEP(*(.vectors.hw_exception)) }
+
+    /* Innermost rendering loops run from LMB: no I-cache misses ever. */
+    .lmb_text : {
+        . = ALIGN(4);
+        *r_draw.o(.text .text.*)
+        *m_fixed.o(.text .text.*)
+        *mb_fastmem.o(.text .text.*)
+    } > LMB
+
+    /* Renderer state and tables (dc_*, ds_*, ylookup, columnofs...). */
+    .lmb_data : {
+        . = ALIGN(8);
+        *r_draw.o(.data .data.*)
+    } > LMB
+
+    .sdata2 : {
+        . = ALIGN(8);
+        __sdata2_start = .;
+        *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+        __sdata2_end = .;
+    } > LMB
+    .sbss2 (NOLOAD) : {
+        __sbss2_start = .;
+        *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+        __sbss2_end = .;
+    } > LMB
+    .sdata : {
+        . = ALIGN(8);
+        __sdata_start = .;
+        *(.sdata .sdata.* .gnu.linkonce.s.*)
+        __sdata_end = .;
+    } > LMB
+    .sbss (NOLOAD) : {
+        . = ALIGN(4);
+        __sbss_start = .;
+        *(.sbss .sbss.* .gnu.linkonce.sb.*)
+        *(.scommon)
+        . = ALIGN(4);
+        __sbss_end = .;
+    } > LMB
+    .lmb_bss (NOLOAD) : {
+        . = ALIGN(32);
+        __lmb_bss_start = .;
+        *(.lmb_bss .lmb_bss.*)
+        *r_draw.o(.bss .bss.* COMMON)
+        . = ALIGN(4);
+        __lmb_bss_end = .;
+    } > LMB
+    .stack (NOLOAD) : {
+        . = ALIGN(16);
+        _stack_bottom = .;
+        . += _STACK_SIZE;
+        _stack_top = .;
+    } > LMB
+
+    .text : {
+        *(.text .text.* .gnu.linkonce.t.*)
+    } > DDR
+    .init : { KEEP(*(.init)) } > DDR
+    .fini : { KEEP(*(.fini)) } > DDR
+    .rodata : {
+        . = ALIGN(8);
+        *(.rodata .rodata.* .gnu.linkonce.r.*)
+        . = ALIGN(32);
+        *(.rodata_wad)
+    } > DDR
+    .data : {
+        . = ALIGN(8);
+        *(.data .data.* .gnu.linkonce.d.*)
+        . = ALIGN(4);
+        __init_array_start = .; KEEP(*(.init_array*)) __init_array_end = .;
+        __fini_array_start = .; KEEP(*(.fini_array*)) __fini_array_end = .;
+    } > DDR
+    .bss (NOLOAD) : {
+        . = ALIGN(32);
+        __bss_start = .;
+        *(.bss .bss.* .gnu.linkonce.b.*)
+        *(COMMON)
+        . = ALIGN(32);
+        __bss_end = .;
+    } > DDR
+    _end = .;
+
+    _SDA_BASE_  = __sdata_start  + ((__sbss_end  - __sdata_start)  / 2);
+    _SDA2_BASE_ = __sdata2_start + ((__sbss2_end - __sdata2_start) / 2);
+
+    /DISCARD/ : { *(.note.GNU-stack) *(.comment) }
+}
+
+ASSERT(_stack_top <= LMB_BASE + LMB_SIZE, "LMB overflow")
+ASSERT(_end <= _heap_start, "image overlaps heap")
