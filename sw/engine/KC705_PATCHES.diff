@@ -1,0 +1,88 @@
+diff -ru -x KC705_PATCHES.diff engine_pristine/doomgeneric.c engine/doomgeneric.c
+--- engine_pristine/doomgeneric.c	2026-10-25 19:07:25.691258231 +0000
++++ engine/doomgeneric.c	2026-10-25 19:07:25.797634853 +0000
+@@ -18,7 +18,9 @@
+ 
+ 	M_FindResponseFile();
+ 
++#ifndef DG_DIRECT_INDEXED
+ 	DG_ScreenBuffer = malloc(DOOMGENERIC_RESX * DOOMGENERIC_RESY * 4);
++#endif
+ 
+ 	DG_Init();
+ 
+diff -ru -x KC705_PATCHES.diff engine_pristine/doomgeneric.h engine/doomgeneric.h
+--- engine_pristine/doomgeneric.h	2026-10-25 19:07:25.691994667 +0000
++++ engine/doomgeneric.h	2026-10-25 19:07:25.797742842 +0000
+@@ -42,6 +42,11 @@
+ int DG_GetKey(int* pressed, unsigned char* key);
+ void DG_SetWindowTitle(const char * title);
+ 
++#ifdef DG_PLATFORM_VIDEOBUFFER
++/* KC705 port: platform-owned SCREENWIDTH*SCREENHEIGHT draw buffer. */
++uint8_t *DG_PlatformVideoBuffer(void);
++#endif
++
+ #ifdef __cplusplus
+ }
+ #endif
+diff -ru -x KC705_PATCHES.diff engine_pristine/i_video.c engine/i_video.c
+--- engine_pristine/i_video.c	2026-10-25 19:07:25.691229710 +0000
++++ engine/i_video.c	2026-10-25 19:07:25.797424738 +0000
+@@ -287,7 +287,12 @@
+ 
+ 
+     /* Allocate screen to draw to */
++#ifdef DG_PLATFORM_VIDEOBUFFER
++	/* KC705 port: the platform supplies the draw buffer (on-chip LMB BRAM). */
++	I_VideoBuffer = DG_PlatformVideoBuffer();
++#else
+ 	I_VideoBuffer = (byte*)Z_Malloc (SCREENWIDTH * SCREENHEIGHT, PU_STATIC, NULL);  // For DOOM to draw on
++#endif
+ 
+ 	screenvisible = true;
+ 
+@@ -297,7 +302,9 @@
+ 
+ void I_ShutdownGraphics (void)
+ {
++#ifndef DG_PLATFORM_VIDEOBUFFER
+ 	Z_Free (I_VideoBuffer);
++#endif
+ }
+ 
+ void I_StartFrame (void)
+@@ -333,6 +340,15 @@
+     //x_offset     = 0;
+     x_offset_end = ((s_Fb.xres - (SCREENWIDTH  * fb_scaling)) * s_Fb.bits_per_pixel/8) - x_offset;
+ 
++#ifdef DG_DIRECT_INDEXED
++    /* KC705 port: the platform scans out 8-bit indices through a hardware
++     * palette, so it consumes I_VideoBuffer and colors[] directly. */
++    (void)y; (void)x_offset; (void)y_offset; (void)x_offset_end;
++    (void)line_in; (void)line_out;
++    DG_DrawFrame();
++    return;
++#endif
++
+     /* DRAW SCREEN */
+     line_in  = (unsigned char *) I_VideoBuffer;
+     line_out = (unsigned char *) DG_ScreenBuffer;
+diff -ru -x KC705_PATCHES.diff engine_pristine/p_maputl.c engine/p_maputl.c
+--- engine_pristine/p_maputl.c	2026-10-25 19:07:25.689684027 +0000
++++ engine/p_maputl.c	2026-10-25 19:26:22.675454722 +0000
+@@ -846,7 +846,14 @@
+ 
+     InterceptsMemoryOverrun(location, intercept->frac);
+     InterceptsMemoryOverrun(location + 4, intercept->isaline);
++#ifdef DG_DETERMINISTIC_POINTERS
++    /* KC705 port, verification builds only: vanilla writes a raw pointer
++     * here, which differs between CPUs/runs; use a fixed value so runs on
++     * MicroBlaze and x86 stay bit-comparable. */
++    InterceptsMemoryOverrun(location + 8, 0x00C0FFEE);
++#else
+     InterceptsMemoryOverrun(location + 8, (int) intercept->d.thing);
++#endif
+ }
+ 
+ 
