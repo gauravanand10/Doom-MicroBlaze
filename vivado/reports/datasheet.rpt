@@ -1,0 +1,786 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Mon Oct 26 17:52:54 2026
+| Host         : <build-host> running 64-bit major release  (build 9200)
+| Command      : report_datasheet -file <project>/vivado/reports/datasheet.rpt
+| Design       : kc705_top
+| Device       : 7k325t-ffg900
+| Speed File   : -2  PRODUCTION 1.12 2017-02-17
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Data Sheet Report
+
+Input Ports Setup/Hold
+
+--------------------------------------------------+---------------------+----------------+----------+---------------+---------+---------------+---------+-----------------------------------------------------------------------------------------------------------------------------------------------------------+
+Reference                                         | Input               | IO Reg         | Delay    |     Setup(ns) | Process |      Hold(ns) | Process | Internal                                                                                                                                                  |
+Clock                                             | Port                | Type           | Type     | to Clk (Edge) | Corner  | to Clk (Edge) | Corner  | Clock                                                                                                                                                     |
+--------------------------------------------------+---------------------+----------------+----------+---------------+---------+---------------+---------+-----------------------------------------------------------------------------------------------------------------------------------------------------------+
+SYSCLK_P                                          | CPU_RESET           | FDPE           | -        |     3.316 (r) | SLOW    |     0.394 (r) | SLOW    | clk_pll_i                                                                                                                                                 |
+SYSCLK_P                                          | CPU_RESET           | FDPE           | -        |     0.517 (r) | FAST    |     2.024 (r) | SLOW    | clk_ref_mmcm_400                                                                                                                                          |
+SYSCLK_P                                          | CPU_RESET           | FDRE           | -        |     2.153 (r) | SLOW    |     0.064 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | GPIO_SW_C           | FDRE           | -        |     2.003 (r) | SLOW    |    -0.416 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | GPIO_SW_E           | FDRE           | -        |     1.580 (r) | FAST    |     0.021 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | GPIO_SW_N           | FDRE           | -        |     0.541 (r) | FAST    |     1.276 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | GPIO_SW_S           | FDRE           | -        |     0.603 (r) | FAST    |     1.187 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | GPIO_SW_W           | FDRE           | -        |     1.339 (r) | FAST    |     0.263 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | IIC_SCL_MAIN        | FDRE           | -        |     1.176 (r) | FAST    |     0.664 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | IIC_SDA_MAIN        | FDRE           | -        |     1.205 (r) | FAST    |     0.631 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | USB_TX              | FDRE           | -        |     1.624 (r) | FAST    |     0.028 (r) | SLOW    | mmcm_clkout0                                                                                                                                              |
+SYSCLK_P                                          | CPU_RESET           | FDPE           | -        |     0.884 (r) | FAST    |     1.442 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[0] | IDDR (IO)      | -        |    -1.214 (r) | FAST    |     3.782 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[0] | IDDR (IO)      | -        |    -1.214 (f) | FAST    |     3.782 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[1] | IDDR (IO)      | -        |    -1.150 (r) | FAST    |     3.717 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[1] | IDDR (IO)      | -        |    -1.150 (f) | FAST    |     3.717 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[2] | IDDR (IO)      | -        |    -1.160 (r) | FAST    |     3.728 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[2] | IDDR (IO)      | -        |    -1.160 (f) | FAST    |     3.728 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[3] | IDDR (IO)      | -        |    -1.168 (r) | FAST    |     3.736 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[3] | IDDR (IO)      | -        |    -1.168 (f) | FAST    |     3.736 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[4] | IDDR (IO)      | -        |    -1.066 (r) | FAST    |     3.395 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[4] | IDDR (IO)      | -        |    -1.066 (f) | FAST    |     3.395 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[5] | IDDR (IO)      | -        |    -1.032 (r) | FAST    |     3.359 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[5] | IDDR (IO)      | -        |    -1.032 (f) | FAST    |     3.359 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[6] | IDDR (IO)      | -        |    -1.051 (r) | FAST    |     3.379 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[6] | IDDR (IO)      | -        |    -1.051 (f) | FAST    |     3.379 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[7] | IDDR (IO)      | -        |    -1.052 (r) | FAST    |     3.381 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[7] | IDDR (IO)      | -        |    -1.052 (f) | FAST    |     3.381 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[0] | IDDR (IO)      | -        |    -1.214 (r) | FAST    |     3.782 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[0] | IDDR (IO)      | -        |    -1.214 (f) | FAST    |     3.782 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[1] | IDDR (IO)      | -        |    -1.150 (r) | FAST    |     3.717 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[1] | IDDR (IO)      | -        |    -1.150 (f) | FAST    |     3.717 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[2] | IDDR (IO)      | -        |    -1.160 (r) | FAST    |     3.728 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[2] | IDDR (IO)      | -        |    -1.160 (f) | FAST    |     3.728 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[3] | IDDR (IO)      | -        |    -1.168 (r) | FAST    |     3.736 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[3] | IDDR (IO)      | -        |    -1.168 (f) | FAST    |     3.736 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[4] | IDDR (IO)      | -        |    -1.066 (r) | FAST    |     3.395 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[4] | IDDR (IO)      | -        |    -1.066 (f) | FAST    |     3.395 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[5] | IDDR (IO)      | -        |    -1.032 (r) | FAST    |     3.359 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[5] | IDDR (IO)      | -        |    -1.032 (f) | FAST    |     3.359 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[6] | IDDR (IO)      | -        |    -1.051 (r) | FAST    |     3.379 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[6] | IDDR (IO)      | -        |    -1.051 (f) | FAST    |     3.379 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[7] | IDDR (IO)      | -        |    -1.052 (r) | FAST    |     3.381 (r) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[7] | IDDR (IO)      | -        |    -1.052 (f) | FAST    |     3.381 (f) | SLOW    | mmcm_ps_clk_bufg_in                                                                                                                                       |
+SYSCLK_P                                          | ddr3_sdram_dq[32]   | ISERDESE2 (IO) | VARIABLE |    -3.134 (r) | FAST    |     5.024 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[32]   | ISERDESE2 (IO) | VARIABLE |    -3.056 (f) | FAST    |     5.024 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[33]   | ISERDESE2 (IO) | VARIABLE |    -3.131 (r) | FAST    |     5.022 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[33]   | ISERDESE2 (IO) | VARIABLE |    -3.053 (f) | FAST    |     5.022 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[34]   | ISERDESE2 (IO) | VARIABLE |    -3.157 (r) | FAST    |     5.047 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[34]   | ISERDESE2 (IO) | VARIABLE |    -3.079 (f) | FAST    |     5.047 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[35]   | ISERDESE2 (IO) | VARIABLE |    -3.159 (r) | FAST    |     5.051 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[35]   | ISERDESE2 (IO) | VARIABLE |    -3.081 (f) | FAST    |     5.051 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[36]   | ISERDESE2 (IO) | VARIABLE |    -3.155 (r) | FAST    |     5.047 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[36]   | ISERDESE2 (IO) | VARIABLE |    -3.077 (f) | FAST    |     5.047 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[37]   | ISERDESE2 (IO) | VARIABLE |    -3.111 (r) | FAST    |     5.004 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[37]   | ISERDESE2 (IO) | VARIABLE |    -3.033 (f) | FAST    |     5.004 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[38]   | ISERDESE2 (IO) | VARIABLE |    -3.134 (r) | FAST    |     5.024 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[38]   | ISERDESE2 (IO) | VARIABLE |    -3.056 (f) | FAST    |     5.024 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[39]   | ISERDESE2 (IO) | VARIABLE |    -3.135 (r) | FAST    |     5.026 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[39]   | ISERDESE2 (IO) | VARIABLE |    -3.057 (f) | FAST    |     5.026 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[40]   | ISERDESE2 (IO) | VARIABLE |    -3.122 (r) | FAST    |     5.005 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[40]   | ISERDESE2 (IO) | VARIABLE |    -3.044 (f) | FAST    |     5.005 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[41]   | ISERDESE2 (IO) | VARIABLE |    -3.125 (r) | FAST    |     5.009 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[41]   | ISERDESE2 (IO) | VARIABLE |    -3.047 (f) | FAST    |     5.009 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[42]   | ISERDESE2 (IO) | VARIABLE |    -3.101 (r) | FAST    |     4.984 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[42]   | ISERDESE2 (IO) | VARIABLE |    -3.023 (f) | FAST    |     4.984 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[43]   | ISERDESE2 (IO) | VARIABLE |    -3.095 (r) | FAST    |     4.978 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[43]   | ISERDESE2 (IO) | VARIABLE |    -3.017 (f) | FAST    |     4.978 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[44]   | ISERDESE2 (IO) | VARIABLE |    -3.123 (r) | FAST    |     5.007 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[44]   | ISERDESE2 (IO) | VARIABLE |    -3.045 (f) | FAST    |     5.007 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[45]   | ISERDESE2 (IO) | VARIABLE |    -3.121 (r) | FAST    |     5.005 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[45]   | ISERDESE2 (IO) | VARIABLE |    -3.043 (f) | FAST    |     5.005 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[46]   | ISERDESE2 (IO) | VARIABLE |    -3.086 (r) | FAST    |     4.970 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[46]   | ISERDESE2 (IO) | VARIABLE |    -3.008 (f) | FAST    |     4.970 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[47]   | ISERDESE2 (IO) | VARIABLE |    -3.078 (r) | FAST    |     4.960 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[47]   | ISERDESE2 (IO) | VARIABLE |    -3.000 (f) | FAST    |     4.960 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[48]   | ISERDESE2 (IO) | VARIABLE |    -3.101 (r) | FAST    |     4.981 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[48]   | ISERDESE2 (IO) | VARIABLE |    -3.023 (f) | FAST    |     4.981 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[49]   | ISERDESE2 (IO) | VARIABLE |    -3.112 (r) | FAST    |     4.993 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[49]   | ISERDESE2 (IO) | VARIABLE |    -3.034 (f) | FAST    |     4.993 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[50]   | ISERDESE2 (IO) | VARIABLE |    -3.133 (r) | FAST    |     5.013 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[50]   | ISERDESE2 (IO) | VARIABLE |    -3.055 (f) | FAST    |     5.013 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[51]   | ISERDESE2 (IO) | VARIABLE |    -3.121 (r) | FAST    |     5.001 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[51]   | ISERDESE2 (IO) | VARIABLE |    -3.043 (f) | FAST    |     5.001 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[52]   | ISERDESE2 (IO) | VARIABLE |    -3.121 (r) | FAST    |     5.002 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[52]   | ISERDESE2 (IO) | VARIABLE |    -3.043 (f) | FAST    |     5.002 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[53]   | ISERDESE2 (IO) | VARIABLE |    -3.134 (r) | FAST    |     5.013 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[53]   | ISERDESE2 (IO) | VARIABLE |    -3.056 (f) | FAST    |     5.013 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[54]   | ISERDESE2 (IO) | VARIABLE |    -3.116 (r) | FAST    |     4.997 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[54]   | ISERDESE2 (IO) | VARIABLE |    -3.038 (f) | FAST    |     4.997 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[55]   | ISERDESE2 (IO) | VARIABLE |    -3.137 (r) | FAST    |     5.016 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[55]   | ISERDESE2 (IO) | VARIABLE |    -3.059 (f) | FAST    |     5.016 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[56]   | ISERDESE2 (IO) | VARIABLE |    -3.109 (r) | FAST    |     4.996 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[56]   | ISERDESE2 (IO) | VARIABLE |    -3.031 (f) | FAST    |     4.996 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[57]   | ISERDESE2 (IO) | VARIABLE |    -3.131 (r) | FAST    |     5.019 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[57]   | ISERDESE2 (IO) | VARIABLE |    -3.053 (f) | FAST    |     5.019 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[58]   | ISERDESE2 (IO) | VARIABLE |    -3.134 (r) | FAST    |     5.021 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[58]   | ISERDESE2 (IO) | VARIABLE |    -3.056 (f) | FAST    |     5.021 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[59]   | ISERDESE2 (IO) | VARIABLE |    -3.138 (r) | FAST    |     5.025 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[59]   | ISERDESE2 (IO) | VARIABLE |    -3.060 (f) | FAST    |     5.025 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[60]   | ISERDESE2 (IO) | VARIABLE |    -3.137 (r) | FAST    |     5.023 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[60]   | ISERDESE2 (IO) | VARIABLE |    -3.059 (f) | FAST    |     5.023 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[61]   | ISERDESE2 (IO) | VARIABLE |    -3.137 (r) | FAST    |     5.023 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[61]   | ISERDESE2 (IO) | VARIABLE |    -3.059 (f) | FAST    |     5.023 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[62]   | ISERDESE2 (IO) | VARIABLE |    -3.111 (r) | FAST    |     5.000 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[62]   | ISERDESE2 (IO) | VARIABLE |    -3.033 (f) | FAST    |     5.000 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[63]   | ISERDESE2 (IO) | VARIABLE |    -3.126 (r) | FAST    |     5.014 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[63]   | ISERDESE2 (IO) | VARIABLE |    -3.048 (f) | FAST    |     5.014 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_0.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[0]    | ISERDESE2 (IO) | VARIABLE |    -3.212 (r) | FAST    |     5.100 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[0]    | ISERDESE2 (IO) | VARIABLE |    -3.134 (f) | FAST    |     5.100 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[1]    | ISERDESE2 (IO) | VARIABLE |    -3.193 (r) | FAST    |     5.080 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[1]    | ISERDESE2 (IO) | VARIABLE |    -3.115 (f) | FAST    |     5.080 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[2]    | ISERDESE2 (IO) | VARIABLE |    -3.206 (r) | FAST    |     5.094 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[2]    | ISERDESE2 (IO) | VARIABLE |    -3.128 (f) | FAST    |     5.094 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[3]    | ISERDESE2 (IO) | VARIABLE |    -3.215 (r) | FAST    |     5.103 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[3]    | ISERDESE2 (IO) | VARIABLE |    -3.137 (f) | FAST    |     5.103 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[4]    | ISERDESE2 (IO) | VARIABLE |    -3.180 (r) | FAST    |     5.067 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[4]    | ISERDESE2 (IO) | VARIABLE |    -3.102 (f) | FAST    |     5.067 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[5]    | ISERDESE2 (IO) | VARIABLE |    -3.216 (r) | FAST    |     5.103 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[5]    | ISERDESE2 (IO) | VARIABLE |    -3.138 (f) | FAST    |     5.103 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[6]    | ISERDESE2 (IO) | VARIABLE |    -3.196 (r) | FAST    |     5.084 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[6]    | ISERDESE2 (IO) | VARIABLE |    -3.118 (f) | FAST    |     5.084 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[7]    | ISERDESE2 (IO) | VARIABLE |    -3.184 (r) | FAST    |     5.073 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[7]    | ISERDESE2 (IO) | VARIABLE |    -3.106 (f) | FAST    |     5.073 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_A.ddr_byte_lane_A/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[8]    | ISERDESE2 (IO) | VARIABLE |    -3.137 (r) | FAST    |     5.016 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[8]    | ISERDESE2 (IO) | VARIABLE |    -3.059 (f) | FAST    |     5.016 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[9]    | ISERDESE2 (IO) | VARIABLE |    -3.148 (r) | FAST    |     5.028 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[9]    | ISERDESE2 (IO) | VARIABLE |    -3.070 (f) | FAST    |     5.028 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[10]   | ISERDESE2 (IO) | VARIABLE |    -3.128 (r) | FAST    |     5.008 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[10]   | ISERDESE2 (IO) | VARIABLE |    -3.050 (f) | FAST    |     5.008 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[11]   | ISERDESE2 (IO) | VARIABLE |    -3.154 (r) | FAST    |     5.034 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[11]   | ISERDESE2 (IO) | VARIABLE |    -3.076 (f) | FAST    |     5.034 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[12]   | ISERDESE2 (IO) | VARIABLE |    -3.120 (r) | FAST    |     5.000 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[12]   | ISERDESE2 (IO) | VARIABLE |    -3.042 (f) | FAST    |     5.000 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[13]   | ISERDESE2 (IO) | VARIABLE |    -3.131 (r) | FAST    |     5.011 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[13]   | ISERDESE2 (IO) | VARIABLE |    -3.053 (f) | FAST    |     5.011 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[14]   | ISERDESE2 (IO) | VARIABLE |    -3.134 (r) | FAST    |     5.015 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[14]   | ISERDESE2 (IO) | VARIABLE |    -3.056 (f) | FAST    |     5.015 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[15]   | ISERDESE2 (IO) | VARIABLE |    -3.134 (r) | FAST    |     5.015 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[15]   | ISERDESE2 (IO) | VARIABLE |    -3.056 (f) | FAST    |     5.015 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_B.ddr_byte_lane_B/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[16]   | ISERDESE2 (IO) | VARIABLE |    -3.124 (r) | FAST    |     5.002 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[16]   | ISERDESE2 (IO) | VARIABLE |    -3.046 (f) | FAST    |     5.002 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[17]   | ISERDESE2 (IO) | VARIABLE |    -3.107 (r) | FAST    |     4.985 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[17]   | ISERDESE2 (IO) | VARIABLE |    -3.029 (f) | FAST    |     4.985 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[18]   | ISERDESE2 (IO) | VARIABLE |    -3.136 (r) | FAST    |     5.012 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[18]   | ISERDESE2 (IO) | VARIABLE |    -3.058 (f) | FAST    |     5.012 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[19]   | ISERDESE2 (IO) | VARIABLE |    -3.135 (r) | FAST    |     5.011 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[19]   | ISERDESE2 (IO) | VARIABLE |    -3.057 (f) | FAST    |     5.011 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[20]   | ISERDESE2 (IO) | VARIABLE |    -3.107 (r) | FAST    |     4.984 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[20]   | ISERDESE2 (IO) | VARIABLE |    -3.029 (f) | FAST    |     4.984 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[21]   | ISERDESE2 (IO) | VARIABLE |    -3.117 (r) | FAST    |     4.995 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[21]   | ISERDESE2 (IO) | VARIABLE |    -3.039 (f) | FAST    |     4.995 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[22]   | ISERDESE2 (IO) | VARIABLE |    -3.119 (r) | FAST    |     4.996 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[22]   | ISERDESE2 (IO) | VARIABLE |    -3.041 (f) | FAST    |     4.996 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[23]   | ISERDESE2 (IO) | VARIABLE |    -3.127 (r) | FAST    |     5.004 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[23]   | ISERDESE2 (IO) | VARIABLE |    -3.049 (f) | FAST    |     5.004 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_C.ddr_byte_lane_C/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[24]   | ISERDESE2 (IO) | VARIABLE |    -3.121 (r) | FAST    |     5.006 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[24]   | ISERDESE2 (IO) | VARIABLE |    -3.043 (f) | FAST    |     5.006 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[25]   | ISERDESE2 (IO) | VARIABLE |    -3.123 (r) | FAST    |     5.006 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[25]   | ISERDESE2 (IO) | VARIABLE |    -3.045 (f) | FAST    |     5.006 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[26]   | ISERDESE2 (IO) | VARIABLE |    -3.144 (r) | FAST    |     5.029 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[26]   | ISERDESE2 (IO) | VARIABLE |    -3.066 (f) | FAST    |     5.029 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[27]   | ISERDESE2 (IO) | VARIABLE |    -3.145 (r) | FAST    |     5.029 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[27]   | ISERDESE2 (IO) | VARIABLE |    -3.067 (f) | FAST    |     5.029 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[28]   | ISERDESE2 (IO) | VARIABLE |    -3.128 (r) | FAST    |     5.011 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[28]   | ISERDESE2 (IO) | VARIABLE |    -3.050 (f) | FAST    |     5.011 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[29]   | ISERDESE2 (IO) | VARIABLE |    -3.139 (r) | FAST    |     5.022 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[29]   | ISERDESE2 (IO) | VARIABLE |    -3.061 (f) | FAST    |     5.022 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[30]   | ISERDESE2 (IO) | VARIABLE |    -3.129 (r) | FAST    |     5.013 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[30]   | ISERDESE2 (IO) | VARIABLE |    -3.051 (f) | FAST    |     5.013 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[31]   | ISERDESE2 (IO) | VARIABLE |    -3.127 (r) | FAST    |     5.012 (r) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+SYSCLK_P                                          | ddr3_sdram_dq[31]   | ISERDESE2 (IO) | VARIABLE |    -3.049 (f) | FAST    |     5.012 (f) | SLOW    | u_memc_ui_top_axi/mem_intfc0/ddr_phy_top0/u_ddr_mc_phy_wrapper/u_ddr_mc_phy/ddr_phy_4lanes_2.u_ddr_phy_4lanes/ddr_byte_lane_D.ddr_byte_lane_D/iserdes_clk |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | CPU_RESET           | FDRE           | -        |     1.976 (r) | SLOW    |    -0.506 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0                                                                                                                      |
+--------------------------------------------------+---------------------+----------------+----------+---------------+---------+---------------+---------+-----------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+
+Output Ports Clock-to-out
+
+--------------------------------------------------+---------------------+----------------+-------+----------------+---------+----------------+---------+--------------------------------------+
+Reference                                         | Output              | IO Reg         | Delay | Max Clk (Edge) | Process | Min Clk (Edge) | Process | Internal                             |
+Clock                                             | Port                | Type           | Type  |    to port(ns) | Corner  |    to port(ns) | Corner  | Clock                                |
+--------------------------------------------------+---------------------+----------------+-------+----------------+---------+----------------+---------+--------------------------------------+
+SYSCLK_P                                          | ddr3_sdram_reset_n  | FDRE           | -     |     11.245 (r) | SLOW    |      4.037 (r) | FAST    | clk_pll_i                            |
+SYSCLK_P                                          | GPIO_LED_0_LS       | FDRE           | -     |     10.388 (r) | SLOW    |      4.752 (r) | FAST    | mmcm_clkout0                         |
+SYSCLK_P                                          | IIC_SCL_MAIN        | FDRE           | -     |     13.217 (r) | SLOW    |      5.197 (r) | FAST    | mmcm_clkout0                         |
+SYSCLK_P                                          | IIC_SDA_MAIN        | FDRE           | -     |     11.401 (r) | SLOW    |      4.121 (r) | FAST    | mmcm_clkout0                         |
+SYSCLK_P                                          | USB_RX              | FDSE           | -     |     11.985 (r) | SLOW    |      5.492 (r) | FAST    | mmcm_clkout0                         |
+SYSCLK_P                                          | ddr3_sdram_dm[4]    | OSERDESE2 (IO) | -     |      7.339 (r) | SLOW    |      3.880 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[32]   | OSERDESE2 (IO) | -     |      7.323 (r) | SLOW    |      3.875 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[33]   | OSERDESE2 (IO) | -     |      7.324 (r) | SLOW    |      3.868 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[34]   | OSERDESE2 (IO) | -     |      7.303 (r) | SLOW    |      3.885 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[35]   | OSERDESE2 (IO) | -     |      7.303 (r) | SLOW    |      3.885 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[36]   | OSERDESE2 (IO) | -     |      7.309 (r) | SLOW    |      3.896 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[37]   | OSERDESE2 (IO) | -     |      7.346 (r) | SLOW    |      3.880 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[38]   | OSERDESE2 (IO) | -     |      7.323 (r) | SLOW    |      3.875 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dq[39]   | OSERDESE2 (IO) | -     |      7.321 (r) | SLOW    |      3.868 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[4] | ODDR (IO)      | -     |      8.550 (r) | SLOW    |      5.003 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[4] | ODDR (IO)      | -     |      8.550 (f) | SLOW    |      5.003 (f) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[4] | ODDR (IO)      | -     |      8.550 (r) | SLOW    |      5.003 (r) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[4] | ODDR (IO)      | -     |      8.550 (f) | SLOW    |      5.003 (f) | FAST    | oserdes_clk                          |
+SYSCLK_P                                          | ddr3_sdram_dm[5]    | OSERDESE2 (IO) | -     |      7.325 (r) | SLOW    |      3.868 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[40]   | OSERDESE2 (IO) | -     |      7.311 (r) | SLOW    |      3.875 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[41]   | OSERDESE2 (IO) | -     |      7.311 (r) | SLOW    |      3.875 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[42]   | OSERDESE2 (IO) | -     |      7.328 (r) | SLOW    |      3.858 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[43]   | OSERDESE2 (IO) | -     |      7.333 (r) | SLOW    |      3.858 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[44]   | OSERDESE2 (IO) | -     |      7.314 (r) | SLOW    |      3.882 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[45]   | OSERDESE2 (IO) | -     |      7.314 (r) | SLOW    |      3.882 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[46]   | OSERDESE2 (IO) | -     |      7.345 (r) | SLOW    |      3.865 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dq[47]   | OSERDESE2 (IO) | -     |      7.353 (r) | SLOW    |      3.865 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[5] | ODDR (IO)      | -     |      8.552 (r) | SLOW    |      4.988 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[5] | ODDR (IO)      | -     |      8.552 (f) | SLOW    |      4.988 (f) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[5] | ODDR (IO)      | -     |      8.552 (r) | SLOW    |      4.988 (r) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[5] | ODDR (IO)      | -     |      8.552 (f) | SLOW    |      4.988 (f) | FAST    | oserdes_clk_1                        |
+SYSCLK_P                                          | ddr3_sdram_dm[6]    | OSERDESE2 (IO) | -     |      7.301 (r) | SLOW    |      3.877 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[48]   | OSERDESE2 (IO) | -     |      7.330 (r) | SLOW    |      3.884 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[49]   | OSERDESE2 (IO) | -     |      7.321 (r) | SLOW    |      3.891 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[50]   | OSERDESE2 (IO) | -     |      7.293 (r) | SLOW    |      3.867 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[51]   | OSERDESE2 (IO) | -     |      7.305 (r) | SLOW    |      3.867 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[52]   | OSERDESE2 (IO) | -     |      7.313 (r) | SLOW    |      3.891 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[53]   | OSERDESE2 (IO) | -     |      7.294 (r) | SLOW    |      3.874 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[54]   | OSERDESE2 (IO) | -     |      7.318 (r) | SLOW    |      3.884 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dq[55]   | OSERDESE2 (IO) | -     |      7.292 (r) | SLOW    |      3.874 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[6] | ODDR (IO)      | -     |      8.555 (r) | SLOW    |      5.001 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[6] | ODDR (IO)      | -     |      8.555 (f) | SLOW    |      5.001 (f) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[6] | ODDR (IO)      | -     |      8.551 (r) | SLOW    |      5.001 (r) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[6] | ODDR (IO)      | -     |      8.551 (f) | SLOW    |      5.001 (f) | FAST    | oserdes_clk_2                        |
+SYSCLK_P                                          | ddr3_sdram_dm[7]    | OSERDESE2 (IO) | -     |      7.296 (r) | SLOW    |      3.867 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[56]   | OSERDESE2 (IO) | -     |      7.325 (r) | SLOW    |      3.875 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[57]   | OSERDESE2 (IO) | -     |      7.306 (r) | SLOW    |      3.888 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[58]   | OSERDESE2 (IO) | -     |      7.296 (r) | SLOW    |      3.858 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[59]   | OSERDESE2 (IO) | -     |      7.292 (r) | SLOW    |      3.858 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[60]   | OSERDESE2 (IO) | -     |      7.295 (r) | SLOW    |      3.864 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[61]   | OSERDESE2 (IO) | -     |      7.296 (r) | SLOW    |      3.864 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[62]   | OSERDESE2 (IO) | -     |      7.326 (r) | SLOW    |      3.875 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dq[63]   | OSERDESE2 (IO) | -     |      7.312 (r) | SLOW    |      3.888 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[7] | ODDR (IO)      | -     |      8.562 (r) | SLOW    |      4.998 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[7] | ODDR (IO)      | -     |      8.562 (f) | SLOW    |      4.998 (f) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[7] | ODDR (IO)      | -     |      8.557 (r) | SLOW    |      4.998 (r) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[7] | ODDR (IO)      | -     |      8.557 (f) | SLOW    |      4.998 (f) | FAST    | oserdes_clk_3                        |
+SYSCLK_P                                          | ddr3_sdram_addr[0]  | OSERDESE2 (IO) | -     |      7.064 (r) | SLOW    |      4.048 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[1]  | OSERDESE2 (IO) | -     |      7.072 (r) | SLOW    |      4.057 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[2]  | OSERDESE2 (IO) | -     |      7.060 (r) | SLOW    |      4.046 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[3]  | OSERDESE2 (IO) | -     |      7.064 (r) | SLOW    |      4.049 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[4]  | OSERDESE2 (IO) | -     |      7.074 (r) | SLOW    |      4.059 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[5]  | OSERDESE2 (IO) | -     |      7.085 (r) | SLOW    |      4.070 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[6]  | OSERDESE2 (IO) | -     |      7.083 (r) | SLOW    |      4.069 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[7]  | OSERDESE2 (IO) | -     |      7.086 (r) | SLOW    |      4.071 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[8]  | OSERDESE2 (IO) | -     |      7.097 (r) | SLOW    |      4.081 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[9]  | OSERDESE2 (IO) | -     |      7.105 (r) | SLOW    |      4.089 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[10] | OSERDESE2 (IO) | -     |      7.069 (r) | SLOW    |      4.054 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[11] | OSERDESE2 (IO) | -     |      7.081 (r) | SLOW    |      4.064 (r) | FAST    | oserdes_clk_4                        |
+SYSCLK_P                                          | ddr3_sdram_addr[12] | OSERDESE2 (IO) | -     |      7.053 (r) | SLOW    |      4.042 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_addr[13] | OSERDESE2 (IO) | -     |      7.043 (r) | SLOW    |      4.034 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_ba[0]    | OSERDESE2 (IO) | -     |      7.041 (r) | SLOW    |      4.033 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_ba[1]    | OSERDESE2 (IO) | -     |      7.038 (r) | SLOW    |      4.030 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_ba[2]    | OSERDESE2 (IO) | -     |      7.049 (r) | SLOW    |      4.041 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_ck_n     | ODDR (IO)      | -     |      7.046 (r) | SLOW    |      4.036 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_ck_n     | ODDR (IO)      | -     |      7.046 (f) | SLOW    |      4.036 (f) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_ck_p     | ODDR (IO)      | -     |      7.046 (r) | SLOW    |      4.036 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_ck_p     | ODDR (IO)      | -     |      7.046 (f) | SLOW    |      4.036 (f) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_cke      | OSERDESE2 (IO) | -     |      7.037 (r) | SLOW    |      4.028 (r) | FAST    | oserdes_clk_5                        |
+SYSCLK_P                                          | ddr3_sdram_cas_n    | OSERDESE2 (IO) | -     |      7.025 (r) | SLOW    |      4.019 (r) | FAST    | oserdes_clk_6                        |
+SYSCLK_P                                          | ddr3_sdram_cs_n     | OSERDESE2 (IO) | -     |      7.031 (r) | SLOW    |      4.023 (r) | FAST    | oserdes_clk_6                        |
+SYSCLK_P                                          | ddr3_sdram_odt      | OSERDESE2 (IO) | -     |      7.019 (r) | SLOW    |      4.011 (r) | FAST    | oserdes_clk_6                        |
+SYSCLK_P                                          | ddr3_sdram_ras_n    | OSERDESE2 (IO) | -     |      7.023 (r) | SLOW    |      4.016 (r) | FAST    | oserdes_clk_6                        |
+SYSCLK_P                                          | ddr3_sdram_we_n     | OSERDESE2 (IO) | -     |      7.033 (r) | SLOW    |      4.026 (r) | FAST    | oserdes_clk_6                        |
+SYSCLK_P                                          | ddr3_sdram_dm[0]    | OSERDESE2 (IO) | -     |      7.267 (r) | SLOW    |      3.883 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[0]    | OSERDESE2 (IO) | -     |      7.253 (r) | SLOW    |      3.888 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[1]    | OSERDESE2 (IO) | -     |      7.267 (r) | SLOW    |      3.878 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[2]    | OSERDESE2 (IO) | -     |      7.252 (r) | SLOW    |      3.871 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[3]    | OSERDESE2 (IO) | -     |      7.243 (r) | SLOW    |      3.871 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[4]    | OSERDESE2 (IO) | -     |      7.280 (r) | SLOW    |      3.878 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[5]    | OSERDESE2 (IO) | -     |      7.246 (r) | SLOW    |      3.888 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[6]    | OSERDESE2 (IO) | -     |      7.270 (r) | SLOW    |      3.899 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dq[7]    | OSERDESE2 (IO) | -     |      7.276 (r) | SLOW    |      3.883 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[0] | ODDR (IO)      | -     |      8.506 (r) | SLOW    |      5.006 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[0] | ODDR (IO)      | -     |      8.506 (f) | SLOW    |      5.006 (f) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[0] | ODDR (IO)      | -     |      8.510 (r) | SLOW    |      5.006 (r) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[0] | ODDR (IO)      | -     |      8.510 (f) | SLOW    |      5.006 (f) | FAST    | oserdes_clk_7                        |
+SYSCLK_P                                          | ddr3_sdram_dm[1]    | OSERDESE2 (IO) | -     |      7.291 (r) | SLOW    |      3.871 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[8]    | OSERDESE2 (IO) | -     |      7.297 (r) | SLOW    |      3.868 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[9]    | OSERDESE2 (IO) | -     |      7.287 (r) | SLOW    |      3.878 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[10]   | OSERDESE2 (IO) | -     |      7.307 (r) | SLOW    |      3.868 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[11]   | OSERDESE2 (IO) | -     |      7.285 (r) | SLOW    |      3.878 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[12]   | OSERDESE2 (IO) | -     |      7.311 (r) | SLOW    |      3.861 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[13]   | OSERDESE2 (IO) | -     |      7.300 (r) | SLOW    |      3.861 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[14]   | OSERDESE2 (IO) | -     |      7.305 (r) | SLOW    |      3.885 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dq[15]   | OSERDESE2 (IO) | -     |      7.305 (r) | SLOW    |      3.885 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[1] | ODDR (IO)      | -     |      8.538 (r) | SLOW    |      4.991 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[1] | ODDR (IO)      | -     |      8.538 (f) | SLOW    |      4.991 (f) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[1] | ODDR (IO)      | -     |      8.541 (r) | SLOW    |      4.991 (r) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[1] | ODDR (IO)      | -     |      8.541 (f) | SLOW    |      4.991 (f) | FAST    | oserdes_clk_8                        |
+SYSCLK_P                                          | ddr3_sdram_dm[2]    | OSERDESE2 (IO) | -     |      7.294 (r) | SLOW    |      3.880 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[16]   | OSERDESE2 (IO) | -     |      7.312 (r) | SLOW    |      3.887 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[17]   | OSERDESE2 (IO) | -     |      7.330 (r) | SLOW    |      3.894 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[18]   | OSERDESE2 (IO) | -     |      7.295 (r) | SLOW    |      3.877 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[19]   | OSERDESE2 (IO) | -     |      7.296 (r) | SLOW    |      3.877 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[20]   | OSERDESE2 (IO) | -     |      7.327 (r) | SLOW    |      3.887 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[21]   | OSERDESE2 (IO) | -     |      7.320 (r) | SLOW    |      3.894 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[22]   | OSERDESE2 (IO) | -     |      7.310 (r) | SLOW    |      3.870 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dq[23]   | OSERDESE2 (IO) | -     |      7.302 (r) | SLOW    |      3.870 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[2] | ODDR (IO)      | -     |      8.549 (r) | SLOW    |      5.004 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[2] | ODDR (IO)      | -     |      8.549 (f) | SLOW    |      5.004 (f) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[2] | ODDR (IO)      | -     |      8.547 (r) | SLOW    |      5.004 (r) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[2] | ODDR (IO)      | -     |      8.547 (f) | SLOW    |      5.004 (f) | FAST    | oserdes_clk_9                        |
+SYSCLK_P                                          | ddr3_sdram_dm[3]    | OSERDESE2 (IO) | -     |      7.297 (r) | SLOW    |      3.890 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[24]   | OSERDESE2 (IO) | -     |      7.320 (r) | SLOW    |      3.891 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[25]   | OSERDESE2 (IO) | -     |      7.312 (r) | SLOW    |      3.890 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[26]   | OSERDESE2 (IO) | -     |      7.296 (r) | SLOW    |      3.891 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[27]   | OSERDESE2 (IO) | -     |      7.288 (r) | SLOW    |      3.889 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[28]   | OSERDESE2 (IO) | -     |      7.307 (r) | SLOW    |      3.890 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[29]   | OSERDESE2 (IO) | -     |      7.295 (r) | SLOW    |      3.889 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[30]   | OSERDESE2 (IO) | -     |      7.308 (r) | SLOW    |      3.890 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dq[31]   | OSERDESE2 (IO) | -     |      7.313 (r) | SLOW    |      3.891 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[3] | ODDR (IO)      | -     |      8.551 (r) | SLOW    |      5.001 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_n[3] | ODDR (IO)      | -     |      8.551 (f) | SLOW    |      5.001 (f) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[3] | ODDR (IO)      | -     |      8.546 (r) | SLOW    |      5.001 (r) | FAST    | oserdes_clk_10                       |
+SYSCLK_P                                          | ddr3_sdram_dqs_p[3] | ODDR (IO)      | -     |      8.546 (f) | SLOW    |      5.001 (f) | FAST    | oserdes_clk_10                       |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_CLK          | MMCME2_ADV     | -     |      5.395 (r) | SLOW    |      1.787 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_CLK          | MMCME2_ADV     | -     |      5.395 (f) | SLOW    |      1.787 (f) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_DE           | FDRE           | -     |      9.484 (r) | SLOW    |      4.442 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[0]         | FDRE           | -     |     10.783 (r) | SLOW    |      5.474 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[1]         | FDRE           | -     |      9.297 (r) | SLOW    |      4.404 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[2]         | FDRE           | -     |      9.471 (r) | SLOW    |      4.452 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[3]         | FDRE           | -     |      9.261 (r) | SLOW    |      4.387 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[4]         | FDSE           | -     |     10.219 (r) | SLOW    |      4.999 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[5]         | FDRE           | -     |      9.553 (r) | SLOW    |      4.556 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[6]         | FDRE           | -     |      9.956 (r) | SLOW    |      4.820 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[7]         | FDRE           | -     |     10.256 (r) | SLOW    |      5.049 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[8]         | FDRE           | -     |      9.231 (r) | SLOW    |      4.381 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[9]         | FDRE           | -     |     11.445 (r) | SLOW    |      5.826 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[10]        | FDRE           | -     |      9.358 (r) | SLOW    |      4.397 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[11]        | FDRE           | -     |      9.357 (r) | SLOW    |      4.393 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[12]        | FDRE           | -     |     10.230 (r) | SLOW    |      4.861 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[13]        | FDRE           | -     |      9.449 (r) | SLOW    |      4.423 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[14]        | FDRE           | -     |     10.164 (r) | SLOW    |      4.835 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_D[15]        | FDSE           | -     |      9.381 (r) | SLOW    |      4.382 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_HSYNC        | FDSE           | -     |      8.887 (r) | SLOW    |      4.371 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1 | HDMI_R_VSYNC        | FDSE           | -     |      9.192 (r) | SLOW    |      4.464 (r) | FAST    | clk_out1_kc705_system_clk_wiz_hdmi_0 |
+--------------------------------------------------+---------------------+----------------+-------+----------------+---------+----------------+---------+--------------------------------------+
+
+
+Setup between Clocks
+
+------------------------------------------------------------------------+-------------------------------------------------------------------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+Source                                                                  | Destination                                                             |  Src:Rise     | Process |  Src:Rise     | Process |  Src:Fall     | Process |  Src:Fall     | Process |
+Clock                                                                   | Clock                                                                   | Dest:Rise(ns) | Corner  | Dest:Fall(ns) | Corner  | Dest:Rise(ns) | Corner  | Dest:Fall(ns) | Corner  |
+------------------------------------------------------------------------+-------------------------------------------------------------------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+SYSCLK_P                                                                | SYSCLK_P                                                                |         7.547 | SLOW    |         6.432 | SLOW    |         0.481 | SLOW    |         1.067 | SLOW    |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1                       | SYSCLK_P                                                                |         0.652 | SLOW    |               |         |               |         |               |         |
+system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   | SYSCLK_P                                                                |         5.538 | SLOW    |               |         |               |         |               |         |
+system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE | SYSCLK_P                                                                |         3.085 | SLOW    |               |         |               |         |               |         |
+SYSCLK_P                                                                | system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1                       |         8.734 | SLOW    |               |         |               |         |               |         |
+system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1                       | system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1                       |         9.811 | SLOW    |               |         |               |         |               |         |
+SYSCLK_P                                                                | system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   |         3.422 | SLOW    |               |         |               |         |               |         |
+system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   | system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   |         5.120 | SLOW    |         2.155 | SLOW    |         1.567 | SLOW    |               |         |
+system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE | system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   |         0.068 | SLOW    |               |         |         3.630 | SLOW    |         1.200 | SLOW    |
+SYSCLK_P                                                                | system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE |         1.990 | SLOW    |               |         |               |         |               |         |
+system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/DRCK   | system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE |         4.863 | SLOW    |         2.530 | SLOW    |               |         |               |         |
+system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE | system_i/kc705_system_i/mdm_1/U0/Use_E2.BSCAN_I/Use_E2.BSCANE2_I/UPDATE |         0.626 | SLOW    |         0.714 | SLOW    |         3.366 | SLOW    |         1.592 | SLOW    |
+------------------------------------------------------------------------+-------------------------------------------------------------------------+---------------+---------+---------------+---------+---------------+---------+---------------+---------+
+
+
+Setup / Hold times for input bus
+Clocked by: SYSCLK_P
+Worst Case Data Window: 2.103 ns
+Ideal Clock Offset to Actual Clock: 4.052 ns
+-------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+                   |             | Process |             | Process | Setup     |  Hold     | Source Offset |
+Source             |   Setup(ns) | Corner  |    Hold(ns) | Corner  | Slack(ns) | Slack(ns) | to Center(ns) |
+-------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+ddr3_sdram_dq[0]   |  -3.212 (r) | FAST    |   5.100 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[0]   |  -3.134 (f) | FAST    |   5.100 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[1]   |  -3.193 (r) | FAST    |   5.080 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[1]   |  -3.115 (f) | FAST    |   5.080 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[2]   |  -3.206 (r) | FAST    |   5.094 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[2]   |  -3.128 (f) | FAST    |   5.094 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[3]   |  -3.215 (r) | FAST    |   5.103 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[3]   |  -3.137 (f) | FAST    |   5.103 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[4]   |  -3.180 (r) | FAST    |   5.067 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[4]   |  -3.102 (f) | FAST    |   5.067 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[5]   |  -3.216 (r) | FAST    |   5.103 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[5]   |  -3.138 (f) | FAST    |   5.103 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[6]   |  -3.196 (r) | FAST    |   5.084 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[6]   |  -3.118 (f) | FAST    |   5.084 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[7]   |  -3.184 (r) | FAST    |   5.073 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[7]   |  -3.106 (f) | FAST    |   5.073 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[8]   |  -3.137 (r) | FAST    |   5.016 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[8]   |  -3.059 (f) | FAST    |   5.016 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[9]   |  -3.148 (r) | FAST    |   5.028 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[9]   |  -3.070 (f) | FAST    |   5.028 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[10]  |  -3.128 (r) | FAST    |   5.008 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[10]  |  -3.050 (f) | FAST    |   5.008 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[11]  |  -3.154 (r) | FAST    |   5.034 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[11]  |  -3.076 (f) | FAST    |   5.034 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[12]  |  -3.120 (r) | FAST    |   5.000 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[12]  |  -3.042 (f) | FAST    |   5.000 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[13]  |  -3.131 (r) | FAST    |   5.011 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[13]  |  -3.053 (f) | FAST    |   5.011 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[14]  |  -3.134 (r) | FAST    |   5.015 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[14]  |  -3.056 (f) | FAST    |   5.015 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[15]  |  -3.134 (r) | FAST    |   5.015 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[15]  |  -3.056 (f) | FAST    |   5.015 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[16]  |  -3.124 (r) | FAST    |   5.002 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[16]  |  -3.046 (f) | FAST    |   5.002 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[17]  |  -3.107 (r) | FAST    |   4.985 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[17]  |  -3.029 (f) | FAST    |   4.985 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[18]  |  -3.136 (r) | FAST    |   5.012 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[18]  |  -3.058 (f) | FAST    |   5.012 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[19]  |  -3.135 (r) | FAST    |   5.011 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[19]  |  -3.057 (f) | FAST    |   5.011 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[20]  |  -3.107 (r) | FAST    |   4.984 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[20]  |  -3.029 (f) | FAST    |   4.984 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[21]  |  -3.117 (r) | FAST    |   4.995 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[21]  |  -3.039 (f) | FAST    |   4.995 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[22]  |  -3.119 (r) | FAST    |   4.996 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[22]  |  -3.041 (f) | FAST    |   4.996 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[23]  |  -3.127 (r) | FAST    |   5.004 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[23]  |  -3.049 (f) | FAST    |   5.004 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[24]  |  -3.121 (r) | FAST    |   5.006 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[24]  |  -3.043 (f) | FAST    |   5.006 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[25]  |  -3.123 (r) | FAST    |   5.006 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[25]  |  -3.045 (f) | FAST    |   5.006 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[26]  |  -3.144 (r) | FAST    |   5.029 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[26]  |  -3.066 (f) | FAST    |   5.029 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[27]  |  -3.145 (r) | FAST    |   5.029 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[27]  |  -3.067 (f) | FAST    |   5.029 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[28]  |  -3.128 (r) | FAST    |   5.011 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[28]  |  -3.050 (f) | FAST    |   5.011 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[29]  |  -3.139 (r) | FAST    |   5.022 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[29]  |  -3.061 (f) | FAST    |   5.022 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[30]  |  -3.129 (r) | FAST    |   5.013 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[30]  |  -3.051 (f) | FAST    |   5.013 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[31]  |  -3.127 (r) | FAST    |   5.012 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[31]  |  -3.049 (f) | FAST    |   5.012 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[32]  |  -3.134 (r) | FAST    |   5.024 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[32]  |  -3.056 (f) | FAST    |   5.024 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[33]  |  -3.131 (r) | FAST    |   5.022 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[33]  |  -3.053 (f) | FAST    |   5.022 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[34]  |  -3.157 (r) | FAST    |   5.047 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[34]  |  -3.079 (f) | FAST    |   5.047 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[35]  |  -3.159 (r) | FAST    |   5.051 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[35]  |  -3.081 (f) | FAST    |   5.051 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[36]  |  -3.155 (r) | FAST    |   5.047 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[36]  |  -3.077 (f) | FAST    |   5.047 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[37]  |  -3.111 (r) | FAST    |   5.004 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[37]  |  -3.033 (f) | FAST    |   5.004 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[38]  |  -3.134 (r) | FAST    |   5.024 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[38]  |  -3.056 (f) | FAST    |   5.024 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[39]  |  -3.135 (r) | FAST    |   5.026 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[39]  |  -3.057 (f) | FAST    |   5.026 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[40]  |  -3.122 (r) | FAST    |   5.005 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[40]  |  -3.044 (f) | FAST    |   5.005 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[41]  |  -3.125 (r) | FAST    |   5.009 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[41]  |  -3.047 (f) | FAST    |   5.009 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[42]  |  -3.101 (r) | FAST    |   4.984 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[42]  |  -3.023 (f) | FAST    |   4.984 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[43]  |  -3.095 (r) | FAST    |   4.978 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[43]  |  -3.017 (f) | FAST    |   4.978 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[44]  |  -3.123 (r) | FAST    |   5.007 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[44]  |  -3.045 (f) | FAST    |   5.007 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[45]  |  -3.121 (r) | FAST    |   5.005 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[45]  |  -3.043 (f) | FAST    |   5.005 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[46]  |  -3.086 (r) | FAST    |   4.970 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[46]  |  -3.008 (f) | FAST    |   4.970 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[47]  |  -3.078 (r) | FAST    |   4.960 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[47]  |  -3.000 (f) | FAST    |   4.960 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[48]  |  -3.101 (r) | FAST    |   4.981 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[48]  |  -3.023 (f) | FAST    |   4.981 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[49]  |  -3.112 (r) | FAST    |   4.993 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[49]  |  -3.034 (f) | FAST    |   4.993 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[50]  |  -3.133 (r) | FAST    |   5.013 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[50]  |  -3.055 (f) | FAST    |   5.013 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[51]  |  -3.121 (r) | FAST    |   5.001 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[51]  |  -3.043 (f) | FAST    |   5.001 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[52]  |  -3.121 (r) | FAST    |   5.002 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[52]  |  -3.043 (f) | FAST    |   5.002 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[53]  |  -3.134 (r) | FAST    |   5.013 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[53]  |  -3.056 (f) | FAST    |   5.013 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[54]  |  -3.116 (r) | FAST    |   4.997 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[54]  |  -3.038 (f) | FAST    |   4.997 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[55]  |  -3.137 (r) | FAST    |   5.016 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[55]  |  -3.059 (f) | FAST    |   5.016 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[56]  |  -3.109 (r) | FAST    |   4.996 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[56]  |  -3.031 (f) | FAST    |   4.996 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[57]  |  -3.131 (r) | FAST    |   5.019 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[57]  |  -3.053 (f) | FAST    |   5.019 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[58]  |  -3.134 (r) | FAST    |   5.021 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[58]  |  -3.056 (f) | FAST    |   5.021 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[59]  |  -3.138 (r) | FAST    |   5.025 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[59]  |  -3.060 (f) | FAST    |   5.025 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[60]  |  -3.137 (r) | FAST    |   5.023 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[60]  |  -3.059 (f) | FAST    |   5.023 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[61]  |  -3.137 (r) | FAST    |   5.023 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[61]  |  -3.059 (f) | FAST    |   5.023 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[62]  |  -3.111 (r) | FAST    |   5.000 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[62]  |  -3.033 (f) | FAST    |   5.000 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[63]  |  -3.126 (r) | FAST    |   5.014 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dq[63]  |  -3.048 (f) | FAST    |   5.014 (f) | SLOW    |       inf |       inf |             - |
+-------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+Worst Case Summary |  -3.000 (f) | FAST    |   5.103 (r) | SLOW    |       inf |       inf |             - |
+-------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+
+
+
+Setup / Hold times for input bus
+Clocked by: SYSCLK_P
+Worst Case Data Window: 2.750 ns
+Ideal Clock Offset to Actual Clock: 2.407 ns
+--------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+                    |             | Process |             | Process | Setup     |  Hold     | Source Offset |
+Source              |   Setup(ns) | Corner  |    Hold(ns) | Corner  | Slack(ns) | Slack(ns) | to Center(ns) |
+--------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+ddr3_sdram_dqs_n[0] |  -1.214 (r) | FAST    |   3.782 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[0] |  -1.214 (f) | FAST    |   3.782 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[1] |  -1.150 (r) | FAST    |   3.717 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[1] |  -1.150 (f) | FAST    |   3.717 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[2] |  -1.160 (r) | FAST    |   3.728 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[2] |  -1.160 (f) | FAST    |   3.728 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[3] |  -1.168 (r) | FAST    |   3.736 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[3] |  -1.168 (f) | FAST    |   3.736 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[4] |  -1.066 (r) | FAST    |   3.395 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[4] |  -1.066 (f) | FAST    |   3.395 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[5] |  -1.032 (r) | FAST    |   3.359 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[5] |  -1.032 (f) | FAST    |   3.359 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[6] |  -1.051 (r) | FAST    |   3.379 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[6] |  -1.051 (f) | FAST    |   3.379 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[7] |  -1.052 (r) | FAST    |   3.381 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_n[7] |  -1.052 (f) | FAST    |   3.381 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[0] |  -1.214 (r) | FAST    |   3.782 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[0] |  -1.214 (f) | FAST    |   3.782 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[1] |  -1.150 (r) | FAST    |   3.717 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[1] |  -1.150 (f) | FAST    |   3.717 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[2] |  -1.160 (r) | FAST    |   3.728 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[2] |  -1.160 (f) | FAST    |   3.728 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[3] |  -1.168 (r) | FAST    |   3.736 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[3] |  -1.168 (f) | FAST    |   3.736 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[4] |  -1.066 (r) | FAST    |   3.395 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[4] |  -1.066 (f) | FAST    |   3.395 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[5] |  -1.032 (r) | FAST    |   3.359 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[5] |  -1.032 (f) | FAST    |   3.359 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[6] |  -1.051 (r) | FAST    |   3.379 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[6] |  -1.051 (f) | FAST    |   3.379 (f) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[7] |  -1.052 (r) | FAST    |   3.381 (r) | SLOW    |       inf |       inf |             - |
+ddr3_sdram_dqs_p[7] |  -1.052 (f) | FAST    |   3.381 (f) | SLOW    |       inf |       inf |             - |
+--------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+Worst Case Summary  |  -1.032 (r) | FAST    |   3.782 (r) | SLOW    |       inf |       inf |             - |
+--------------------+-------------+---------+-------------+---------+-----------+-----------+---------------+
+
+
+
+Max / Min delays for output bus
+Clocked by: system_i/kc705_system_i/clk_wiz_hdmi/inst/clk_in1
+Bus Skew: 2.214 ns
+-------------------+--------------+---------+-------------+---------+----------+
+                   |      Max     | Process |     Min     | Process | Edge     |
+Pad                |    Delay(ns) | Corner  |   Delay(ns) | Corner  | Skew(ns) |
+-------------------+--------------+---------+-------------+---------+----------+
+HDMI_R_D[0]        |   10.783 (r) | SLOW    |   5.474 (r) | FAST    |    1.552 |
+HDMI_R_D[1]        |    9.297 (r) | SLOW    |   4.404 (r) | FAST    |    0.066 |
+HDMI_R_D[2]        |    9.471 (r) | SLOW    |   4.452 (r) | FAST    |    0.240 |
+HDMI_R_D[3]        |    9.261 (r) | SLOW    |   4.387 (r) | FAST    |    0.030 |
+HDMI_R_D[4]        |   10.219 (r) | SLOW    |   4.999 (r) | FAST    |    0.989 |
+HDMI_R_D[5]        |    9.553 (r) | SLOW    |   4.556 (r) | FAST    |    0.322 |
+HDMI_R_D[6]        |    9.956 (r) | SLOW    |   4.820 (r) | FAST    |    0.725 |
+HDMI_R_D[7]        |   10.256 (r) | SLOW    |   5.049 (r) | FAST    |    1.025 |
+HDMI_R_D[8]        |    9.231 (r) | SLOW    |   4.381 (r) | FAST    |    0.000 |
+HDMI_R_D[9]        |   11.445 (r) | SLOW    |   5.826 (r) | FAST    |    2.214 |
+HDMI_R_D[10]       |    9.358 (r) | SLOW    |   4.397 (r) | FAST    |    0.128 |
+HDMI_R_D[11]       |    9.357 (r) | SLOW    |   4.393 (r) | FAST    |    0.126 |
+HDMI_R_D[12]       |   10.230 (r) | SLOW    |   4.861 (r) | FAST    |    0.999 |
+HDMI_R_D[13]       |    9.449 (r) | SLOW    |   4.423 (r) | FAST    |    0.219 |
+HDMI_R_D[14]       |   10.164 (r) | SLOW    |   4.835 (r) | FAST    |    0.934 |
+HDMI_R_D[15]       |    9.381 (r) | SLOW    |   4.382 (r) | FAST    |    0.150 |
+-------------------+--------------+---------+-------------+---------+----------+
+Worst Case Summary |   11.445 (r) | SLOW    |   4.381 (r) | FAST    |    2.214 |
+-------------------+--------------+---------+-------------+---------+----------+
+
+
+
+Max / Min delays for output bus
+Clocked by: SYSCLK_P
+Bus Skew: 0.062 ns
+--------------------+-------------+---------+-------------+---------+----------+
+                    |     Max     | Process |     Min     | Process | Edge     |
+Pad                 |   Delay(ns) | Corner  |   Delay(ns) | Corner  | Skew(ns) |
+--------------------+-------------+---------+-------------+---------+----------+
+ddr3_sdram_addr[0]  |   7.064 (r) | SLOW    |   4.048 (r) | FAST    |    0.020 |
+ddr3_sdram_addr[1]  |   7.072 (r) | SLOW    |   4.057 (r) | FAST    |    0.029 |
+ddr3_sdram_addr[2]  |   7.060 (r) | SLOW    |   4.046 (r) | FAST    |    0.017 |
+ddr3_sdram_addr[3]  |   7.064 (r) | SLOW    |   4.049 (r) | FAST    |    0.020 |
+ddr3_sdram_addr[4]  |   7.074 (r) | SLOW    |   4.059 (r) | FAST    |    0.030 |
+ddr3_sdram_addr[5]  |   7.085 (r) | SLOW    |   4.070 (r) | FAST    |    0.042 |
+ddr3_sdram_addr[6]  |   7.083 (r) | SLOW    |   4.069 (r) | FAST    |    0.040 |
+ddr3_sdram_addr[7]  |   7.086 (r) | SLOW    |   4.071 (r) | FAST    |    0.042 |
+ddr3_sdram_addr[8]  |   7.097 (r) | SLOW    |   4.081 (r) | FAST    |    0.053 |
+ddr3_sdram_addr[9]  |   7.105 (r) | SLOW    |   4.089 (r) | FAST    |    0.062 |
+ddr3_sdram_addr[10] |   7.069 (r) | SLOW    |   4.054 (r) | FAST    |    0.026 |
+ddr3_sdram_addr[11] |   7.081 (r) | SLOW    |   4.064 (r) | FAST    |    0.038 |
+ddr3_sdram_addr[12] |   7.053 (r) | SLOW    |   4.042 (r) | FAST    |    0.009 |
+ddr3_sdram_addr[13] |   7.043 (r) | SLOW    |   4.034 (r) | FAST    |    0.000 |
+--------------------+-------------+---------+-------------+---------+----------+
+Worst Case Summary  |   7.105 (r) | SLOW    |   4.034 (r) | FAST    |    0.062 |
+--------------------+-------------+---------+-------------+---------+----------+
+
+
+
+Max / Min delays for output bus
+Clocked by: SYSCLK_P
+Bus Skew: 0.011 ns
+-------------------+-------------+---------+-------------+---------+----------+
+                   |     Max     | Process |     Min     | Process | Edge     |
+Pad                |   Delay(ns) | Corner  |   Delay(ns) | Corner  | Skew(ns) |
+-------------------+-------------+---------+-------------+---------+----------+
+ddr3_sdram_ba[0]   |   7.041 (r) | SLOW    |   4.033 (r) | FAST    |    0.003 |
+ddr3_sdram_ba[1]   |   7.038 (r) | SLOW    |   4.030 (r) | FAST    |    0.000 |
+ddr3_sdram_ba[2]   |   7.049 (r) | SLOW    |   4.041 (r) | FAST    |    0.011 |
+-------------------+-------------+---------+-------------+---------+----------+
+Worst Case Summary |   7.049 (r) | SLOW    |   4.030 (r) | FAST    |    0.011 |
+-------------------+-------------+---------+-------------+---------+----------+
+
+
+
+Max / Min delays for output bus
+Clocked by: SYSCLK_P
+Bus Skew: 0.072 ns
+-------------------+-------------+---------+-------------+---------+----------+
+                   |     Max     | Process |     Min     | Process | Edge     |
+Pad                |   Delay(ns) | Corner  |   Delay(ns) | Corner  | Skew(ns) |
+-------------------+-------------+---------+-------------+---------+----------+
+ddr3_sdram_dm[0]   |   7.267 (r) | SLOW    |   3.883 (r) | FAST    |    0.016 |
+ddr3_sdram_dm[1]   |   7.291 (r) | SLOW    |   3.871 (r) | FAST    |    0.024 |
+ddr3_sdram_dm[2]   |   7.294 (r) | SLOW    |   3.880 (r) | FAST    |    0.027 |
+ddr3_sdram_dm[3]   |   7.297 (r) | SLOW    |   3.890 (r) | FAST    |    0.030 |
+ddr3_sdram_dm[4]   |   7.339 (r) | SLOW    |   3.880 (r) | FAST    |    0.072 |
+ddr3_sdram_dm[5]   |   7.325 (r) | SLOW    |   3.868 (r) | FAST    |    0.059 |
+ddr3_sdram_dm[6]   |   7.301 (r) | SLOW    |   3.877 (r) | FAST    |    0.034 |
+ddr3_sdram_dm[7]   |   7.296 (r) | SLOW    |   3.867 (r) | FAST    |    0.029 |
+-------------------+-------------+---------+-------------+---------+----------+
+Worst Case Summary |   7.339 (r) | SLOW    |   3.867 (r) | FAST    |    0.072 |
+-------------------+-------------+---------+-------------+---------+----------+
+
+
+
+Max / Min delays for output bus
+Clocked by: SYSCLK_P
+Bus Skew: 0.109 ns
+-------------------+-------------+---------+-------------+---------+----------+
+                   |     Max     | Process |     Min     | Process | Edge     |
+Pad                |   Delay(ns) | Corner  |   Delay(ns) | Corner  | Skew(ns) |
+-------------------+-------------+---------+-------------+---------+----------+
+ddr3_sdram_dq[0]   |   7.253 (r) | SLOW    |   3.888 (r) | FAST    |    0.030 |
+ddr3_sdram_dq[1]   |   7.267 (r) | SLOW    |   3.878 (r) | FAST    |    0.024 |
+ddr3_sdram_dq[2]   |   7.252 (r) | SLOW    |   3.871 (r) | FAST    |    0.013 |
+ddr3_sdram_dq[3]   |   7.243 (r) | SLOW    |   3.871 (r) | FAST    |    0.013 |
+ddr3_sdram_dq[4]   |   7.280 (r) | SLOW    |   3.878 (r) | FAST    |    0.037 |
+ddr3_sdram_dq[5]   |   7.246 (r) | SLOW    |   3.888 (r) | FAST    |    0.030 |
+ddr3_sdram_dq[6]   |   7.270 (r) | SLOW    |   3.899 (r) | FAST    |    0.041 |
+ddr3_sdram_dq[7]   |   7.276 (r) | SLOW    |   3.883 (r) | FAST    |    0.033 |
+ddr3_sdram_dq[8]   |   7.297 (r) | SLOW    |   3.868 (r) | FAST    |    0.054 |
+ddr3_sdram_dq[9]   |   7.287 (r) | SLOW    |   3.878 (r) | FAST    |    0.044 |
+ddr3_sdram_dq[10]  |   7.307 (r) | SLOW    |   3.868 (r) | FAST    |    0.064 |
+ddr3_sdram_dq[11]  |   7.285 (r) | SLOW    |   3.878 (r) | FAST    |    0.042 |
+ddr3_sdram_dq[12]  |   7.311 (r) | SLOW    |   3.861 (r) | FAST    |    0.068 |
+ddr3_sdram_dq[13]  |   7.300 (r) | SLOW    |   3.861 (r) | FAST    |    0.057 |
+ddr3_sdram_dq[14]  |   7.305 (r) | SLOW    |   3.885 (r) | FAST    |    0.062 |
+ddr3_sdram_dq[15]  |   7.305 (r) | SLOW    |   3.885 (r) | FAST    |    0.062 |
+ddr3_sdram_dq[16]  |   7.312 (r) | SLOW    |   3.887 (r) | FAST    |    0.069 |
+ddr3_sdram_dq[17]  |   7.330 (r) | SLOW    |   3.894 (r) | FAST    |    0.086 |
+ddr3_sdram_dq[18]  |   7.295 (r) | SLOW    |   3.877 (r) | FAST    |    0.052 |
+ddr3_sdram_dq[19]  |   7.296 (r) | SLOW    |   3.877 (r) | FAST    |    0.053 |
+ddr3_sdram_dq[20]  |   7.327 (r) | SLOW    |   3.887 (r) | FAST    |    0.083 |
+ddr3_sdram_dq[21]  |   7.320 (r) | SLOW    |   3.894 (r) | FAST    |    0.077 |
+ddr3_sdram_dq[22]  |   7.310 (r) | SLOW    |   3.870 (r) | FAST    |    0.067 |
+ddr3_sdram_dq[23]  |   7.302 (r) | SLOW    |   3.870 (r) | FAST    |    0.059 |
+ddr3_sdram_dq[24]  |   7.320 (r) | SLOW    |   3.891 (r) | FAST    |    0.077 |
+ddr3_sdram_dq[25]  |   7.312 (r) | SLOW    |   3.890 (r) | FAST    |    0.069 |
+ddr3_sdram_dq[26]  |   7.296 (r) | SLOW    |   3.891 (r) | FAST    |    0.053 |
+ddr3_sdram_dq[27]  |   7.288 (r) | SLOW    |   3.889 (r) | FAST    |    0.045 |
+ddr3_sdram_dq[28]  |   7.307 (r) | SLOW    |   3.890 (r) | FAST    |    0.064 |
+ddr3_sdram_dq[29]  |   7.295 (r) | SLOW    |   3.889 (r) | FAST    |    0.052 |
+ddr3_sdram_dq[30]  |   7.308 (r) | SLOW    |   3.890 (r) | FAST    |    0.065 |
+ddr3_sdram_dq[31]  |   7.313 (r) | SLOW    |   3.891 (r) | FAST    |    0.070 |
+ddr3_sdram_dq[32]  |   7.323 (r) | SLOW    |   3.875 (r) | FAST    |    0.080 |
+ddr3_sdram_dq[33]  |   7.324 (r) | SLOW    |   3.868 (r) | FAST    |    0.081 |
+ddr3_sdram_dq[34]  |   7.303 (r) | SLOW    |   3.885 (r) | FAST    |    0.060 |
+ddr3_sdram_dq[35]  |   7.303 (r) | SLOW    |   3.885 (r) | FAST    |    0.060 |
+ddr3_sdram_dq[36]  |   7.309 (r) | SLOW    |   3.896 (r) | FAST    |    0.065 |
+ddr3_sdram_dq[37]  |   7.346 (r) | SLOW    |   3.880 (r) | FAST    |    0.103 |
+ddr3_sdram_dq[38]  |   7.323 (r) | SLOW    |   3.875 (r) | FAST    |    0.080 |
+ddr3_sdram_dq[39]  |   7.321 (r) | SLOW    |   3.868 (r) | FAST    |    0.078 |
+ddr3_sdram_dq[40]  |   7.311 (r) | SLOW    |   3.875 (r) | FAST    |    0.067 |
+ddr3_sdram_dq[41]  |   7.311 (r) | SLOW    |   3.875 (r) | FAST    |    0.068 |
+ddr3_sdram_dq[42]  |   7.328 (r) | SLOW    |   3.858 (r) | FAST    |    0.085 |
+ddr3_sdram_dq[43]  |   7.333 (r) | SLOW    |   3.858 (r) | FAST    |    0.090 |
+ddr3_sdram_dq[44]  |   7.314 (r) | SLOW    |   3.882 (r) | FAST    |    0.071 |
+ddr3_sdram_dq[45]  |   7.314 (r) | SLOW    |   3.882 (r) | FAST    |    0.071 |
+ddr3_sdram_dq[46]  |   7.345 (r) | SLOW    |   3.865 (r) | FAST    |    0.102 |
+ddr3_sdram_dq[47]  |   7.353 (r) | SLOW    |   3.865 (r) | FAST    |    0.109 |
+ddr3_sdram_dq[48]  |   7.330 (r) | SLOW    |   3.884 (r) | FAST    |    0.087 |
+ddr3_sdram_dq[49]  |   7.321 (r) | SLOW    |   3.891 (r) | FAST    |    0.078 |
+ddr3_sdram_dq[50]  |   7.293 (r) | SLOW    |   3.867 (r) | FAST    |    0.050 |
+ddr3_sdram_dq[51]  |   7.305 (r) | SLOW    |   3.867 (r) | FAST    |    0.062 |
+ddr3_sdram_dq[52]  |   7.313 (r) | SLOW    |   3.891 (r) | FAST    |    0.070 |
+ddr3_sdram_dq[53]  |   7.294 (r) | SLOW    |   3.874 (r) | FAST    |    0.051 |
+ddr3_sdram_dq[54]  |   7.318 (r) | SLOW    |   3.884 (r) | FAST    |    0.075 |
+ddr3_sdram_dq[55]  |   7.292 (r) | SLOW    |   3.874 (r) | FAST    |    0.048 |
+ddr3_sdram_dq[56]  |   7.325 (r) | SLOW    |   3.875 (r) | FAST    |    0.082 |
+ddr3_sdram_dq[57]  |   7.306 (r) | SLOW    |   3.888 (r) | FAST    |    0.063 |
+ddr3_sdram_dq[58]  |   7.296 (r) | SLOW    |   3.858 (r) | FAST    |    0.053 |
+ddr3_sdram_dq[59]  |   7.292 (r) | SLOW    |   3.858 (r) | FAST    |    0.049 |
+ddr3_sdram_dq[60]  |   7.295 (r) | SLOW    |   3.864 (r) | FAST    |    0.052 |
+ddr3_sdram_dq[61]  |   7.296 (r) | SLOW    |   3.864 (r) | FAST    |    0.052 |
+ddr3_sdram_dq[62]  |   7.326 (r) | SLOW    |   3.875 (r) | FAST    |    0.083 |
+ddr3_sdram_dq[63]  |   7.312 (r) | SLOW    |   3.888 (r) | FAST    |    0.069 |
+-------------------+-------------+---------+-------------+---------+----------+
+Worst Case Summary |   7.353 (r) | SLOW    |   3.858 (r) | FAST    |    0.109 |
+-------------------+-------------+---------+-------------+---------+----------+
+
+
+
+Max / Min delays for output bus
+Clocked by: SYSCLK_P
+Bus Skew: 0.056 ns
+--------------------+-------------+---------+-------------+---------+----------+
+                    |     Max     | Process |     Min     | Process | Edge     |
+Pad                 |   Delay(ns) | Corner  |   Delay(ns) | Corner  | Skew(ns) |
+--------------------+-------------+---------+-------------+---------+----------+
+ddr3_sdram_dqs_n[0] |   8.506 (r) | SLOW    |   5.006 (r) | FAST    |    0.018 |
+ddr3_sdram_dqs_n[0] |   8.506 (f) | SLOW    |   5.006 (f) | FAST    |    0.018 |
+ddr3_sdram_dqs_n[1] |   8.538 (r) | SLOW    |   4.991 (r) | FAST    |    0.032 |
+ddr3_sdram_dqs_n[1] |   8.538 (f) | SLOW    |   4.991 (f) | FAST    |    0.032 |
+ddr3_sdram_dqs_n[2] |   8.549 (r) | SLOW    |   5.004 (r) | FAST    |    0.043 |
+ddr3_sdram_dqs_n[2] |   8.549 (f) | SLOW    |   5.004 (f) | FAST    |    0.043 |
+ddr3_sdram_dqs_n[3] |   8.551 (r) | SLOW    |   5.001 (r) | FAST    |    0.045 |
+ddr3_sdram_dqs_n[3] |   8.551 (f) | SLOW    |   5.001 (f) | FAST    |    0.045 |
+ddr3_sdram_dqs_n[4] |   8.550 (r) | SLOW    |   5.003 (r) | FAST    |    0.044 |
+ddr3_sdram_dqs_n[4] |   8.550 (f) | SLOW    |   5.003 (f) | FAST    |    0.044 |
+ddr3_sdram_dqs_n[5] |   8.552 (r) | SLOW    |   4.988 (r) | FAST    |    0.046 |
+ddr3_sdram_dqs_n[5] |   8.552 (f) | SLOW    |   4.988 (f) | FAST    |    0.046 |
+ddr3_sdram_dqs_n[6] |   8.555 (r) | SLOW    |   5.001 (r) | FAST    |    0.048 |
+ddr3_sdram_dqs_n[6] |   8.555 (f) | SLOW    |   5.001 (f) | FAST    |    0.048 |
+ddr3_sdram_dqs_n[7] |   8.562 (r) | SLOW    |   4.998 (r) | FAST    |    0.056 |
+ddr3_sdram_dqs_n[7] |   8.562 (f) | SLOW    |   4.998 (f) | FAST    |    0.056 |
+ddr3_sdram_dqs_p[0] |   8.510 (r) | SLOW    |   5.006 (r) | FAST    |    0.018 |
+ddr3_sdram_dqs_p[0] |   8.510 (f) | SLOW    |   5.006 (f) | FAST    |    0.018 |
+ddr3_sdram_dqs_p[1] |   8.541 (r) | SLOW    |   4.991 (r) | FAST    |    0.035 |
+ddr3_sdram_dqs_p[1] |   8.541 (f) | SLOW    |   4.991 (f) | FAST    |    0.035 |
+ddr3_sdram_dqs_p[2] |   8.547 (r) | SLOW    |   5.004 (r) | FAST    |    0.040 |
+ddr3_sdram_dqs_p[2] |   8.547 (f) | SLOW    |   5.004 (f) | FAST    |    0.040 |
+ddr3_sdram_dqs_p[3] |   8.546 (r) | SLOW    |   5.001 (r) | FAST    |    0.040 |
+ddr3_sdram_dqs_p[3] |   8.546 (f) | SLOW    |   5.001 (f) | FAST    |    0.040 |
+ddr3_sdram_dqs_p[4] |   8.550 (r) | SLOW    |   5.003 (r) | FAST    |    0.043 |
+ddr3_sdram_dqs_p[4] |   8.550 (f) | SLOW    |   5.003 (f) | FAST    |    0.043 |
+ddr3_sdram_dqs_p[5] |   8.552 (r) | SLOW    |   4.988 (r) | FAST    |    0.046 |
+ddr3_sdram_dqs_p[5] |   8.552 (f) | SLOW    |   4.988 (f) | FAST    |    0.046 |
+ddr3_sdram_dqs_p[6] |   8.551 (r) | SLOW    |   5.001 (r) | FAST    |    0.045 |
+ddr3_sdram_dqs_p[6] |   8.551 (f) | SLOW    |   5.001 (f) | FAST    |    0.045 |
+ddr3_sdram_dqs_p[7] |   8.557 (r) | SLOW    |   4.998 (r) | FAST    |    0.051 |
+ddr3_sdram_dqs_p[7] |   8.557 (f) | SLOW    |   4.998 (f) | FAST    |    0.051 |
+--------------------+-------------+---------+-------------+---------+----------+
+Worst Case Summary  |   8.562 (r) | SLOW    |   4.988 (r) | FAST    |    0.056 |
+--------------------+-------------+---------+-------------+---------+----------+
+
+
+
