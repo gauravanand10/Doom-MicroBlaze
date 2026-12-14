@@ -1,0 +1,41 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Mon Oct 26 17:52:37 2026
+| Host         : <build-host> running 64-bit major release  (build 9200)
+| Command      : report_high_fanout_nets -max_nets 20 -file <project>/vivado/reports/high_fanout_nets.rpt
+| Design       : kc705_top
+| Device       : xc7k325t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+High Fan-out Nets Information
+
+1. Summary
+----------
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------+--------+-------------+
+| Net Name                                                                                                                                                  | Fanout | Driver Type |
++-----------------------------------------------------------------------------------------------------------------------------------------------------------+--------+-------------+
+| system_i/kc705_system_i/microblaze_0/U0/MicroBlaze_Core_I/sync_reset                                                                                      |   1542 | FDRE        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/u_axi_mc/axi_mc_w_channel_0/wready_reg_0                       |   1295 | FDRE        |
+| system_i/kc705_system_i/axi_smc/inst/m00_nodes/m00_w_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    792 | FDRE        |
+| system_i/kc705_system_i/axi_smc/inst/s00_nodes/s00_w_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    792 | LUT1        |
+| system_i/kc705_system_i/axi_smc/inst/s03_nodes/s03_w_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    792 | LUT1        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/u_ui_top/ui_wr_data0/wdf_rdy_ns                                |    784 | LUT6        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/u_ui_top/ui_wr_data0/wb_wr_data_addr_w[1]                      |    769 | LUT4        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/u_ui_top/ui_wr_data0/wb_wr_data_addr_w[2]                      |    769 | LUT4        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/u_ui_top/ui_wr_data0/wb_wr_data_addr_w[3]                      |    769 | LUT4        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/u_ui_top/ui_wr_data0/wb_wr_data_addr_w[4]                      |    769 | LUT4        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/u_ui_top/ui_wr_data0/write_data_control.wb_wr_data_addr0_ns    |    769 | LUT5        |
+| system_i/kc705_system_i/axi_smc/inst/m00_nodes/m00_r_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    712 | FDRE        |
+| system_i/kc705_system_i/axi_smc/inst/s00_nodes/s00_r_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    712 | LUT1        |
+| system_i/kc705_system_i/axi_smc/inst/s01_nodes/s01_r_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    712 | LUT1        |
+| system_i/kc705_system_i/axi_smc/inst/s02_nodes/s02_r_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    712 | LUT1        |
+| system_i/kc705_system_i/axi_smc/inst/s03_nodes/s03_r_node/inst/inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/wr_wea  |    712 | LUT1        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/mem_intfc0/mc0/col_mach0/read_fifo.fifo_out_data_r_reg[7]_0[1] |    690 | FDRE        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/mem_intfc0/mc0/col_mach0/read_fifo.fifo_out_data_r_reg[7]_0[2] |    690 | FDRE        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/mem_intfc0/mc0/col_mach0/read_fifo.fifo_out_data_r_reg[7]_0[3] |    690 | FDRE        |
+| system_i/kc705_system_i/mig_7series_0/u_kc705_system_mig_7series_0_0_mig/u_memc_ui_top_axi/mem_intfc0/mc0/col_mach0/read_fifo.fifo_out_data_r_reg[7]_0[4] |    690 | FDRE        |
++-----------------------------------------------------------------------------------------------------------------------------------------------------------+--------+-------------+
+
+
