@@ -1,0 +1,60 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Mon Oct 26 17:52:24 2026
+| Host         : <build-host> running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 3 -file <project>/vivado/reports/utilization_hierarchical.rpt
+| Design       : kc705_top
+| Device       : xc7k325tffg900-2
+| Speed File   : -2
+| Design State : Routed
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++---------------------------------+----------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+|             Instance            |                 Module                 | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | DSP Blocks |
++---------------------------------+----------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+| kc705_top                       |                                  (top) |      26463 |      20003 |    5442 | 1018 | 28179 |     62 |      0 |          4 |
+|   (kc705_top)                   |                                  (top) |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|   system_i                      |                   kc705_system_wrapper |      26463 |      20003 |    5442 | 1018 | 28179 |     62 |      0 |          4 |
+|     (system_i)                  |                   kc705_system_wrapper |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|     kc705_system_i              |                           kc705_system |      26463 |      20003 |    5442 | 1018 | 28179 |     62 |      0 |          4 |
+|       (kc705_system_i)          |                           kc705_system |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       axi_blit_accel_0          |        kc705_system_axi_blit_accel_0_0 |        516 |        516 |       0 |    0 |   529 |      0 |      0 |          0 |
+|       axi_gpio_buttons          |        kc705_system_axi_gpio_buttons_0 |         44 |         44 |       0 |    0 |    77 |      0 |      0 |          0 |
+|       axi_gpio_led              |            kc705_system_axi_gpio_led_0 |         32 |         32 |       0 |    0 |    36 |      0 |      0 |          0 |
+|       axi_iic_0                 |               kc705_system_axi_iic_0_0 |        380 |        370 |       0 |   10 |   374 |      0 |      0 |          0 |
+|       axi_smc                   |                 kc705_system_axi_smc_0 |       9128 |       5464 |    3340 |  324 | 14332 |      0 |      0 |          0 |
+|       axi_timer_0               |             kc705_system_axi_timer_0_0 |        289 |        289 |       0 |    0 |   241 |      0 |      0 |          0 |
+|       axi_uartlite_0            |          kc705_system_axi_uartlite_0_0 |         90 |         80 |       0 |   10 |   107 |      0 |      0 |          0 |
+|       axi_video_ctrl_0          |        kc705_system_axi_video_ctrl_0_0 |         87 |         87 |       0 |    0 |   155 |      0 |      0 |          0 |
+|       clk_wiz_hdmi              |            kc705_system_clk_wiz_hdmi_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       iic_mux_reset_release     |   kc705_system_iic_mux_reset_release_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       irq_any                   |                 kc705_system_irq_any_0 |          1 |          1 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       irq_concat                |              kc705_system_irq_concat_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       mdm_1                     |                   kc705_system_mdm_1_0 |         93 |         86 |       0 |    7 |   110 |      0 |      0 |          0 |
+|       microblaze_0              |            kc705_system_microblaze_0_0 |       2534 |       2344 |      64 |  126 |  2357 |     28 |      0 |          4 |
+|       microblaze_0_axi_intc     |   kc705_system_microblaze_0_axi_intc_0 |        135 |        103 |      32 |    0 |   184 |      0 |      0 |          0 |
+|       microblaze_0_axi_periph   | kc705_system_microblaze_0_axi_periph_0 |        243 |        243 |       0 |    0 |   130 |      0 |      0 |          0 |
+|       microblaze_0_local_memory |   microblaze_0_local_memory_imp_XC5XDO |         31 |         29 |       0 |    2 |    14 |     32 |      0 |          0 |
+|       microblaze_0_xlconcat     |   kc705_system_microblaze_0_xlconcat_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       mig_7series_0             |           kc705_system_mig_7series_0_0 |      11386 |       9277 |    1574 |  535 |  8990 |      0 |      0 |          0 |
+|       mig_mmcm_unlocked         |       kc705_system_mig_mmcm_unlocked_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       reset_button_invert       |     kc705_system_reset_button_invert_0 |          0 |          0 |       0 |    0 |     0 |      0 |      0 |          0 |
+|       rst_mig_7series_0_100M    |  kc705_system_rst_mig_7series_0_100M_0 |         18 |         17 |       0 |    1 |    38 |      0 |      0 |          0 |
+|       rst_mig_7series_0_200M    |  kc705_system_rst_mig_7series_0_200M_0 |         16 |         15 |       0 |    1 |    33 |      0 |      0 |          0 |
+|       rst_video                 |               kc705_system_rst_video_0 |         17 |         16 |       0 |    1 |    33 |      0 |      0 |          0 |
+|       rst_video_mem             |           kc705_system_rst_video_mem_0 |         17 |         16 |       0 |    1 |    33 |      0 |      0 |          0 |
+|       video_out_0               |             kc705_system_video_out_0_0 |       1410 |        978 |     432 |    0 |   406 |      2 |      0 |          0 |
++---------------------------------+----------------------------------------+------------+------------+---------+------+-------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+
