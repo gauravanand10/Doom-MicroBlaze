@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36833461/README.md)
 # WAD
 
 Put the IWAD here as `doom1.wad`. It isn't tracked by git.
